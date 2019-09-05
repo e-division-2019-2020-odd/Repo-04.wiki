@@ -9,12 +9,18 @@
 ###  Loading-unloading machines are divided into two basic groups: loaders, which primarily perform loading operations but are often also used for conveying goods, and unloaders, which are generally used only for unloading bulk goods. The term “loading-unloading machine” is also used in a broader sense to apply to all machines that can be used in loading-unloading work, such as cranes, portable and mobile conveyors, power shovels, and scrapers.[1]
 
 ## EXISTING SOLUTIONS
+###  Brick Loading And Unloading Machine
+![](https://www.keller.de/cache/dia_e105d05e637828bc6ee4bfea8e6c69d2.jpg)
 
-## ****2. INTEGRATED ROBOT SYSTEM FOR CHUCK WORK .****
+### ****2. INTEGRATED ROBOT SYSTEM FOR CHUCK WORK .****
 ![](https://www.fanuc.eu/~/media/corporate/products/robots/m10/m10-10m/400x400/m-10ia-10m-indutrial-robot-banner.jpg)
+### This robot takes a raw workpiece from the rack and brings it to the first chuck after the doors are already opened automatically. When the operations are performed in both chucks, the robot arm removes the finished workpiece from the second chuck and places it on the IRS-CW. This cycle goes on repeating itelf.
+### The robot is a 6-axis industrial model with an integrated construction. This means that all control cables are built into in the arm to facilitate the movement.It takes about 5 minutes for setting the automatic loading and unloading of a new workpiece.
+### The robot can be used for a workpiece of maximum weight 50 kg.
 
-### The robot is a 6-axis industrial model with an integrated construction. This means that all control cables are built into in the arm to facilitate the movement and to ensure that the cables are always guarded.
-
+### Components:-
+### * Two grippers- One gripper for the raw product and one gripper for the finished product.
+### * Recieving Tray
 
 ## 3.HANDLE ROBOT.
    
