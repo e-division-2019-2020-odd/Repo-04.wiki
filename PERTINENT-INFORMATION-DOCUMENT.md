@@ -12,12 +12,16 @@
 ## ****2. Integrated Robot System for Chuck Work.****
 ![](https://www.fanuc.eu/~/media/corporate/products/robots/m10/m10-10m/400x400/m-10ia-10m-indutrial-robot-banner.jpg)
 
-The robot is a 6-axis industrial model with an integrated construction. This means that all control cables are built into in the arm to facilitate the movement and to ensure that the cables are always guarded.
+### The robot is a 6-axis industrial model with an integrated construction. This means that all control cables are built into in the arm to facilitate the movement and to ensure that the cables are always guarded.
 
 
 ## 3.HANDLE ROBOT
    
 ![](https://image.futurezone.at/images/cfs_landscape_616w_347h/3368401/5iV_hB08Uns.jpg)
+
+### Handle robot is a robot that uses legs and wheels to provide highly agile and small-footprint material handling solutions for logistics. Using an active counterbalancing system, Handle can pick up and move cases weighing over 30lbs. Its versatile design allows it to tackle pallet building, depalletizing and truck unloading tasks in the warehouse - all in one robot.
+
+### Handle robot's design combines the same dynamics, balance and mobile manipulation characteristics of quadruped or humanoid robots, but in a significantly simplified system. The combination of power and agility make Handle capable of automating difficult manipulation tasks in human-sized environments without the need for installing complicated additional equipment.
 
 
 
