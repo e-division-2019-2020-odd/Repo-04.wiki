@@ -9,6 +9,11 @@
 ###  Loading-unloading machines are divided into two basic groups: loaders, which primarily perform loading operations but are often also used for conveying goods, and unloaders, which are generally used only for unloading bulk goods. The term “loading-unloading machine” is also used in a broader sense to apply to all machines that can be used in loading-unloading work, such as cranes, portable and mobile conveyors, power shovels, and scrapers.[1]
 
 ## Existing Solutions
+## ****2. Integrated Robot System for Chuck Work.****
+![](https://www.fanuc.eu/~/media/corporate/products/robots/m10/m10-10m/400x400/m-10ia-10m-indutrial-robot-banner.jpg)
+
+The robot is a 6-axis industrial model with an integrated construction. This means that all control cables are built into in the arm to facilitate the movement and to ensure that the cables are always guarded.
+
 
 ## 3.HANDLE ROBOT
    
