@@ -8,6 +8,8 @@
 
 ###  Loading-unloading machines are divided into two basic groups: loaders, which primarily perform loading operations but are often also used for conveying goods, and unloaders, which are generally used only for unloading bulk goods. The term “loading-unloading machine” is also used in a broader sense to apply to all machines that can be used in loading-unloading work, such as cranes, portable and mobile conveyors, power shovels, and scrapers.[1]
 
+### Existing Solutions
+
 
 
 
