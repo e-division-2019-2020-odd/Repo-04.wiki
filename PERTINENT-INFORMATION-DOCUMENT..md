@@ -22,15 +22,15 @@
 ### * suction lifts
 ### * electromagnetic cranes
 
-|SL NO|MECHANICAL/ELECTRICAL COMPONENTS|WORKING PRINCIPLE|LINKS|
-|--|--|--|--|
- |1| motors,battery,conveyor belts,automated sensors| here the sacks are sensed and loaded to the vehicle using the conveyor belts and the automated sensing machines which senses the sacks.| 
- |2| chains,motors,semi-automated control system control| the conveyor puts the loads on adesired location,while the chains with the automated systems carries the loads to the preffered location for loading or un loading| 
- |3 |sensors,robotic arm|There is a use of hydraulics,here the sensors identify the boxes and transfer them to the conveyor belt,here there is a use of automation programming sensing.| 
+ |SL NO|MECHANICAL/ELECTRICAL COMPONENTS|WORKING PRINCIPLE|LINKS|
+ |--|--|--|--|
+   |1|  motors,battery,conveyor belts,automated sensors| here the sacks are sensed and loaded to the vehicle using the conveyor belts and the automated sensing machines which senses the sacks.|https://www.youtube.com/watch?v=U7_lxH-qB5I| 
+   |2| chains,motors,semi-automated control system control| the conveyor puts the loads on adesired location,while the chains with the automated systems carries the loads to the preffered location for loading or unloading| https://www.youtube.com/watch?v=pbpvyZqZgL0|
+  |3 |sensors,robotic arm|There is a use of hydraulics,here the sensors identify the boxes and transfer them to the conveyor belt,here there is a use of automation programming sensing.| https://www.youtube.com/watch?v=1pVwxnpDiO4|
 
 # 1. CONVEYOR BELTS:
 
-  ##  Belt conveyors are One of the basic tools in material handling industry,these are most commonly used in transportation of heavy loads.conveyors system allows quick and efficient transportation for a wide variety of material ,which make them very popular in material handling and packaging industries.[2]
+  ###  Belt conveyors are One of the basic tools in material handling industry,these are most commonly used in transportation of heavy loads.conveyors system allows quick and efficient transportation for a wide variety of material ,which make them very popular in material handling and packaging industries.[2]
                  
  ![](https://raymondhandling.com/wp-content/uploads/2015/03/Belt_conveyor.jpg)  
           fig. [3] 
@@ -38,13 +38,13 @@
 ## working and its components:https://youtu.be/aHeUEnUZDA8
 
 # 2.FORKLIFTS:
-## Forklifts are one of the most powerful vehicles for builders. Whether you need to move heavy loads in a warehouse or construction field, forklifts can safely lift objects which  humans cannot.[4]
+###  Forklifts are one of the most powerful vehicles for builders. Whether you need to move heavy loads in a warehouse or construction field, forklifts can safely lift objects which  humans cannot.[4]
 ![](https://s3-us-west-1.amazonaws.com/acropolis-wp-content-uploads/2018/09/warehouse-forklift.jpg)
 fig[5]
 ### WORKING OF FORKLIFTS:https://youtu.be/95kb-PcPYsM
 
 # 3.ELECTROMAGNETIC CRANES:
-## Electromagnetic Crane is a kind of lifting machine that uses electromagnetic principles to carry loads such as steels. The main part of the electromagnetic crane is the magnet. Switch on the current, the electromagnet steel items to absorb, transport to the designated place. Cut off the current, the magnetism disappears, and the steel stuff comes down. Electromagnetic crane is very convenient to use, but it must be used with the current. It can be used in waste steel recovery department and steelmaking workshop.[6]
+ ### Electromagnetic Crane is a kind of lifting machine that uses electromagnetic principles to carry loads such as steels. The main part of the electromagnetic crane is the magnet. Switch on the current, the electromagnet steel items to absorb, transport to the designated place. Cut off the current, the magnetism disappears, and the steel stuff comes down. Electromagnetic crane is very convenient to use, but it must be used with the current. It can be used in waste steel recovery department and steelmaking workshop.[6]
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfKnViazRUIdnTbKM-WZtZLIDYltWQDjUAubTaaDnwTZcgDULO)
 fig[6]
 
@@ -52,7 +52,7 @@ fig[6]
 
 # 4 .ROBOTIC ARMS:
 
- ##  A typical robotic arm is made up of seven metal segments, joined by six joints. The computer controls the robot by rotating individual step motors connected to each.industrial robots are automated,programmable and capable of movement 0n three or more axis.they can assist in material handling.[7]
+   ### A typical robotic arm is made up of seven metal segments, joined by six joints. The computer controls the robot by rotating individual step motors connected to each.industrial robots are automated,programmable and capable of movement 0n three or more axis.they can assist in material handling.[7]
 ![](https://cdn.hswstatic.com/gif/robot-car.jpg)
 
  ## Working of robotic arm :https://youtu.be/nvrV4boPDOg
