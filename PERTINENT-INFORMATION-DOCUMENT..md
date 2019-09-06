@@ -21,6 +21,12 @@
 ### * hydraulic lifts
 ### * suction lifts
 ### * electromagnetic cranes
+
+|SL NO|MECHANICAL/ELECTRICAL COMPONENTS|WORKING PRINCIPLE|LINKS|
+|--|--|--|--|
+ |1| motors,battery,conveyor belts,automated sensors| here the sacks are sensed and loaded to the vehicle using the conveyor belts and the automated sensing machines which senses the sacks.| 
+ |2| chains,motors,semi-automated control system control| the conveyor puts the loads on adesired location,while the chains with the automated systems carries the loads to the preffered location for loading or un loading| 
+ |3 |sensors,robotic arm|There is a use of hydraulics,here the sensors identify the boxes and transfer them to the conveyor belt,here there is a use of automation programming sensing.| 
 ###  Brick Loading And Unloading Machine
 ![](https://www.keller.de/cache/dia_e105d05e637828bc6ee4bfea8e6c69d2.jpg)
 
