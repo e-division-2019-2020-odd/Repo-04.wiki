@@ -13,7 +13,7 @@
 
 ###  Loading-unloading machines are divided into two basic groups: loaders, which primarily perform loading operations but are often also used for conveying goods, and unloaders, which are generally used only for unloading bulk goods. The term “loading-unloading machine” is also used in a broader sense to apply to all machines that can be used in loading-unloading work, such as cranes, portable and mobile conveyors, power shovels, and scrapers.[1]
 
-# THE EXISTING SOLUTIONS FOR LOADING UNLOADING
+# THE EXISTING SOLUTIONS FOR LOADING UNLOADING BOT
 
 ### * Robotic arms
 ### * conveyor belts
@@ -21,14 +21,7 @@
 ### * hydraulic lifts
 ### * suction lifts
 ### * electromagnetic cranes
-
- |SL NO|MECHANICAL/ELECTRICAL COMPONENTS|WORKING PRINCIPLE|LINKS|
- |--|--|--|--|
-   |1|  motors,battery,conveyor belts,automated sensors| here the sacks are sensed and loaded to the vehicle using the conveyor belts and the automated sensing machines which senses the sacks.|https://www.youtube.com/watch?v=U7_lxH-qB5I| 
-   |2| chains,motors,semi-automated control system control| the conveyor puts the loads on adesired location,while the chains with the automated systems carries the loads to the preffered location for loading or unloading| https://www.youtube.com/watch?v=pbpvyZqZgL0|
-  |3 |sensors,robotic arm|There is a use of hydraulics,here the sensors identify the boxes and transfer them to the conveyor belt,here there is a use of automation programming sensing.| https://www.youtube.com/watch?v=1pVwxnpDiO4|
-
-# 1. CONVEYOR BELTS:
+#  1. CONVEYOR BELTS:
 
   ###  Belt conveyors are One of the basic tools in material handling industry,these are most commonly used in transportation of heavy loads.conveyors system allows quick and efficient transportation for a wide variety of material ,which make them very popular in material handling and packaging industries.[2]
                  
@@ -37,20 +30,20 @@
  
 ## working and its components:https://youtu.be/aHeUEnUZDA8
 
-# 2.FORKLIFTS:
+## 2.FORKLIFTS:
 ###  Forklifts are one of the most powerful vehicles for builders. Whether you need to move heavy loads in a warehouse or construction field, forklifts can safely lift objects which  humans cannot.[4]
 ![](https://s3-us-west-1.amazonaws.com/acropolis-wp-content-uploads/2018/09/warehouse-forklift.jpg)
 fig[5]
 ### WORKING OF FORKLIFTS:https://youtu.be/95kb-PcPYsM
 
-# 3.ELECTROMAGNETIC CRANES:
+## 3.ELECTROMAGNETIC CRANES:
  ### Electromagnetic Crane is a kind of lifting machine that uses electromagnetic principles to carry loads such as steels. The main part of the electromagnetic crane is the magnet. Switch on the current, the electromagnet steel items to absorb, transport to the designated place. Cut off the current, the magnetism disappears, and the steel stuff comes down. Electromagnetic crane is very convenient to use, but it must be used with the current. It can be used in waste steel recovery department and steelmaking workshop.[6]
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfKnViazRUIdnTbKM-WZtZLIDYltWQDjUAubTaaDnwTZcgDULO)
 fig[6]
 
  ## WORKING:https://youtu.be/-Rh5bsUJYw4
 
-# 4 .ROBOTIC ARMS:
+## 4 .ROBOTIC ARMS:
 
    ### A typical robotic arm is made up of seven metal segments, joined by six joints. The computer controls the robot by rotating individual step motors connected to each.industrial robots are automated,programmable and capable of movement 0n three or more axis.they can assist in material handling.[7]
 ![](https://cdn.hswstatic.com/gif/robot-car.jpg)
@@ -106,10 +99,7 @@ fig [8]
 
 
 
-###  Brick Loading And Unloading Machine
-![](https://www.keller.de/cache/dia_e105d05e637828bc6ee4bfea8e6c69d2.jpg)
-
-### ****2. INTEGRATED ROBOT SYSTEM FOR CHUCK WORK .****
+### 5. INTEGRATED ROBOT SYSTEM FOR CHUCK WORK .****
 ![](https://www.fanuc.eu/~/media/corporate/products/robots/m10/m10-10m/400x400/m-10ia-10m-indutrial-robot-banner.jpg)
 ### This robot takes a raw workpiece from the rack and brings it to the first chuck after the doors are already opened automatically. When the operations are performed in both chucks, the robot arm removes the finished workpiece from the second chuck and places it on the IRS-CW. This cycle goes on repeating itelf.
 ### The robot is a 6-axis industrial model with an integrated construction. This means that all control cables are built into in the arm to facilitate the movement.It takes about 5 minutes for setting the automatic loading and unloading of a new workpiece.
@@ -119,7 +109,7 @@ fig [8]
 ### * Two grippers- One gripper for the raw product and one gripper for the finished product.
 ### * Recieving Tray
 
-## 3.HANDLE ROBOT.
+## 6.HANDLE ROBOT.
    
 ![](https://image.futurezone.at/images/cfs_landscape_616w_347h/3368401/5iV_hB08Uns.jpg)
 
@@ -135,7 +125,7 @@ fig [8]
 
 ###  As usual for Boston Dynamics, these robots seem leagues more capable and advanced than anything else out there, but is there ever a plan to make money doing this? Handle  robot is certainly the most useful looking job-oriented robot the company has ever produced.
 
-## 4.MATERIAL HANDLING EQUIPMENT.
+## 7.MATERIAL HANDLING EQUIPMENT.
 
 ![](https://engmag.in/wp-content/uploads/2017/12/Indian-Material-Handling-Industry-Eying-the-future.jpg)  [05]
 
@@ -177,10 +167,19 @@ fig [8]
 
 ## Bulk Material Handling Equipmennts
 
-### Bulk material handling refers to the storing, transportation and control of materials in loose bulk form. These materials can include food, liquid, or minerals, among others. Generally, these pieces of equipment deal with the items in loose form, such as conveyor belts or elevators designed to move large quantities of material, or in packaged form, through the use of drums and hoppers.[6]
+### Bulk material handling refers to the storing, transportation and control of materials in loose bulk form. These materials can include food, liquid, or minerals, among others. Generally, these pieces of equipment deal with the items in loose form, such as conveyor belts or elevators designed to move large quantities of material, or in packaged form, through the use of drums and hoppers.[6] 
 
 
+# COMPONENTS AND SUB COMPONENETS USED
 
-            
 
-                                  
+ |SL NO       |MECHANICAL/ELECTRICAL COMPONENTS     |WORKING PRINCIPLE     |LINKS         |
+ |--|--|--|--|
+   |1|  motors,battery,conveyor belts,automated sensors         | here the sacks are sensed and loaded to the vehicle using the conveyor belts and the automated sensing machines which senses the sacks.        |https://www.youtube.com/watch?v=U7_lxH-qB5I     | 
+   |2| chains,motors,semi-automated control system control      | the conveyor puts the loads on adesired location,while the chains with the automated systems carries the loads to the preffered location for loading or unloading     | https://www.youtube.com/watch?v=pbpvyZqZgL0    |
+  |3 |sensors,robotic arm   |There is a use of hydraulics,here the sensors identify the boxes and transfer them to the conveyor belt,here there is a use of automation programming sensing.       | https://www.youtube.com/watch?v=1pVwxnpDiO4  
+  |
+
+# 4.DIY PROJECTS
+
+  * 
