@@ -62,7 +62,11 @@ fig [8]
 *  [6] https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfKnViazRUIdnTbKM-WZtZLIDYltWQDjUAubTaaDnwTZcgDULO
 *  [7]https://science.howstuffworks.com/robot2.htm
 *  [8]https://cdn.hswstatic.com/gif/robot-car.jpg
-
+   [9]https://howtomechatronics.com
+   [10]https://howtomechatronics.com/wp-content/uploads/2018/09/DIY-Arduino-Robot-Arm-with-Smartphone-Control-600x337.jpg
+   [11]https://howtomechatronics.com/wp-content/uploads/2019/07/Arduino-Robot-Arm-and-Mecanum-Wheels-Robot-Circuit-Diagram.png
+   [12]
+   [13]
 
 
 
@@ -127,6 +131,48 @@ fig [8]
   |3 |sensors,robotic arm   |There is a use of hydraulics,here the sensors identify the boxes and transfer them to the conveyor belt,here there is a use of automation programming sensing.       | https://www.youtube.com/watch?v=1pVwxnpDiO4  
   |
 
-# 4.DIY PROJECTS
+# DIY PROJECTS:
+## 1.Arduino Robot Arm with Smartphone Control:
+###  When it comes to automated manufacturing, robot arms play big role with so many applications. They are often used for welding, assembling, packing, painting, pick and place tasks and much more. This Arduino project is actually a robotic arm made out of 3D printed parts, servo motors joints and controlled using an Arduino Nano. What’s even cooler we can control the robot arm wirelessly via a smartphone and a custom build Android application.[9]
+![](https://howtomechatronics.com/wp-content/uploads/2018/09/DIY-Arduino-Robot-Arm-with-Smartphone-Control-600x337.jpg)
+Fig[10]
+### The robot arm has 5 degrees of freedom, so we need 5 servo motors, plus an additional servo for the gripper mechanism. For the communication with the smartphone we use the HC-05 Bluetooth module
 
-  * 
+## Arduino Robot Circuit Diagram:
+### Here’s the circuit diagram of this project and how everything needs to be connected.
+![](https://howtomechatronics.com/wp-content/uploads/2019/07/Arduino-Robot-Arm-and-Mecanum-Wheels-Robot-Circuit-Diagram.png)
+fig[11]
+# components required[11]:
+* ###  Stepper Motor – NEMA 17 
+* ###  DRV8825 Stepper Driver
+* ###  MG996R Servo Motor 
+* ###  SG90 Micro Servo Motor 
+* ###  HC-05 Bluetooth Module 
+* ###  Li-Po battery 
+* ###  Arduino Mega Board.
+
+# mechanism:https://www.youtube.com/watch?v=_B3gWd3A_SI	
+
+## advantages:
+###  * it can shift load from one place to another place easily.
+###  * we can control it by using mobile application.
+###  * it requires less space.
+ ## application to control:
+	https://howtomechatronics.com/projects/arduino-robot-arm-and-mecanum-wheels-platform-automatic-operation/#unlock
+
+## COST ESTIMATION:
+|component|cost in rupees|
+|--|--|
+|Stepper Motor – NEMA 17 |700 |
+|DRV8825 Stepper Driver|690 |
+|MG996R Servo Motor |400  |
+|SG90 Micro Servo Motor |110  |
+|HC-05 Bluetooth Module |240  |
+|Li-Po battery |800  |
+|Arduino Mega Board|750 | 
+|body parts|320|
+|total|4010|
+
+
+
+2.
