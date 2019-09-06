@@ -8,7 +8,14 @@
 | 3.| How much weight lifting capacity should the machine have?|i want the machine that would lift  about 50-60 kg at a time.| Constraint|
 | 4.|What is ur budget constraint for the machine?| my budget is around 50,000-70,000 INR.| Constraint|
 | 5.| What should be the mode of instruction?| i need buttons and control rods as mode of instruction.|Objective |
-| 6.|within what time do you want me to deliver the machine?| i need it within 3-4 weeks.|  |
- 7.                              
-
-
+| 6.|Within what time do you want me to deliver the machine?| i need it within 3-4 weeks.|Constraint|
+| 7.| what kind of loading and unloading machine u prefer?| i prefer to have a semi-automatic loading and unloading machine.|Objective|
+| 8.|According to u,what should be the size of the machine?|i would like to have a machine of 12ft in length,5ft breadth and 6 ft width.|Constraint|
+| 9.|Do you want the machine to have speed adjustments?|yes,i would like to have speed adjustments since it would help me control the machine in a better way.|Function|
+| 10.|Would you like to have a extra storage space in the machine?|Yes,i would like to have a extra storage space in order to store any neccesary things required in case of emergency.|Function|
+| 11.|How should the machine perform loading and unloading according to u?| i need my work done in short time so once the instruction given it should automatically perform all the functions and stop once unloading is completely is done.|Objective|
+| 12.|Would like to have a weight limit indicator?|Ofcourse it would make my work easier so that i will not have to weigh it before i instruct the machine to load and unload.|Function|
+| 13.|How many goods,boxes,or ganny bags do you want the machine to lift at once?|At once the machine lift 2-3
+boxes or ganny bags.|Function|
+| 14.|Would you like to have a alaram system to indicate once the work is done?|yes,i would like to have alaram system since its good if i get a indication so that i instruct the machine for next work. |Function|
+| 15.|Do you want the machine to perform any other functions other than these?|yes,it would the best use of machine if few brushes and soft sponges are attached near the moving base so that the floor also gets cleaned along with loading and unloading work.On the whole a multitasking machine with good motile strength and flawlessness is required.|Function|
