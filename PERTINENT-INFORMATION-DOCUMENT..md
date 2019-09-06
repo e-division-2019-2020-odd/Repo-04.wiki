@@ -28,7 +28,21 @@
  |2| chains,motors,semi-automated control system control| the conveyor puts the loads on adesired location,while the chains with the automated systems carries the loads to the preffered location for loading or un loading| 
  |3 |sensors,robotic arm|There is a use of hydraulics,here the sensors identify the boxes and transfer them to the conveyor belt,here there is a use of automation programming sensing.| 
 
-# 1.CONVEYOR BELTS:
+# 1. CONVEYOR BELTS:
+
+  ##  Belt conveyors are One of the basic tools in material handling industry,these are most commonly used in transportation of heavy loads.conveyors system allows quick and efficient transportation for a wide variety of material ,which make them very popular in material handling and packaging industries.[2]
+                 
+ ![](https://raymondhandling.com/wp-content/uploads/2015/03/Belt_conveyor.jpg)  
+          fig. [3] 
+ 
+## working and its components:https://youtu.be/aHeUEnUZDA8
+
+# 2.FORKLIFTS:
+## Forklifts are one of the most powerful vehicles for builders. Whether you need to move heavy loads in a warehouse or construction field, forklifts can safely lift objects which  humans cannot.[4]
+![](https://s3-us-west-1.amazonaws.com/acropolis-wp-content-uploads/2018/09/warehouse-forklift.jpg)
+fig[5]
+### WORKING OF FORKLIFTS:https://youtu.be/95kb-PcPYsM
+
 
 ###  Brick Loading And Unloading Machine
 ![](https://www.keller.de/cache/dia_e105d05e637828bc6ee4bfea8e6c69d2.jpg)
