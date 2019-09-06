@@ -2,8 +2,6 @@
 
 ## NEED STATEMENT:
 ### one of the warehouses in your town likes to go for automation of loading unloading of goods you have to design a machine that detects when a goods vehicles parked and then loads as per requirements.
-## ACTUAL PROBLEM:
-### One of the warehouses in your town likes to go for automation of loading unloading of goods you have to design a machine that detects when a goods vehicles parked and then loads as per requirements.
 
 # ABOUT LOADING AND UNLOADING MACHINE:
 
