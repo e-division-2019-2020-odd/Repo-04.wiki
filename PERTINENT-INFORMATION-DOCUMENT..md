@@ -48,10 +48,15 @@ fig[5]
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfKnViazRUIdnTbKM-WZtZLIDYltWQDjUAubTaaDnwTZcgDULO)
 fig[6]
 
-# WORKING:https://youtu.be/-Rh5bsUJYw4
+ ## WORKING:https://youtu.be/-Rh5bsUJYw4
 
-4.
+# 4 .ROBOTIC ARMS:
 
+ ##  A typical robotic arm is made up of seven metal segments, joined by six joints. The computer controls the robot by rotating individual step motors connected to each.industrial robots are automated,programmable and capable of movement 0n three or more axis.they can assist in material handling.[7]
+![](https://cdn.hswstatic.com/gif/robot-car.jpg)
+
+ ## Working of robotic arm :https://youtu.be/nvrV4boPDOg
+fig [8]
 
 
 
