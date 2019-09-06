@@ -1,6 +1,11 @@
-# LOADING AND UNLOADING BOT 
+#  LOADING AND UNLOADING MACHINE 
 
-## INTRODUCTION
+## NEED STATEMENT:
+### one of the warehouses in your town likes to go for automation of loading unloading of goods you have to design a machine that detects when a goods vehicles parked and then loads as per requirements.
+## ACTUAL PROBLEM:
+### One of the warehouses in your town likes to go for automation of loading unloading of goods you have to design a machine that detects when a goods vehicles parked and then loads as per requirements.
+
+# ABOUT LOADING AND UNLOADING MACHINE:
 
 ### An intermittent-operation or continuous-operation conveying machine used to perform loading-unloading, conveying, and stacking operations with bulk and unit  goods. The machines frequently include independent elevaters or conveying machines or units.
 
@@ -8,7 +13,14 @@
 
 ###  Loading-unloading machines are divided into two basic groups: loaders, which primarily perform loading operations but are often also used for conveying goods, and unloaders, which are generally used only for unloading bulk goods. The term “loading-unloading machine” is also used in a broader sense to apply to all machines that can be used in loading-unloading work, such as cranes, portable and mobile conveyors, power shovels, and scrapers.[1]
 
-## EXISTING SOLUTIONS
+# THE EXISTING SOLUTIONS FOR LOADING UNLOADING
+
+### * Robotic arms
+### * conveyor belts
+### * forklifts
+### * hydraulic lifts
+### * suction lifts
+### * electromagnetic cranes
 ###  Brick Loading And Unloading Machine
 ![](https://www.keller.de/cache/dia_e105d05e637828bc6ee4bfea8e6c69d2.jpg)
 
