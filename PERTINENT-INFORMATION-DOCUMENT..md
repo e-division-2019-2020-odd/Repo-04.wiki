@@ -43,6 +43,63 @@
 fig[5]
 ### WORKING OF FORKLIFTS:https://youtu.be/95kb-PcPYsM
 
+# 3.ELECTROMAGNETIC CRANES:
+## Electromagnetic Crane is a kind of lifting machine that uses electromagnetic principles to carry loads such as steels. The main part of the electromagnetic crane is the magnet. Switch on the current, the electromagnet steel items to absorb, transport to the designated place. Cut off the current, the magnetism disappears, and the steel stuff comes down. Electromagnetic crane is very convenient to use, but it must be used with the current. It can be used in waste steel recovery department and steelmaking workshop.[6]
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfKnViazRUIdnTbKM-WZtZLIDYltWQDjUAubTaaDnwTZcgDULO)
+fig[6]
+
+# WORKING:https://youtu.be/-Rh5bsUJYw4
+
+4.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ###  Brick Loading And Unloading Machine
 ![](https://www.keller.de/cache/dia_e105d05e637828bc6ee4bfea8e6c69d2.jpg)
