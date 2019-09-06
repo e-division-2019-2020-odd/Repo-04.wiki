@@ -53,7 +53,16 @@ fig [8]
 
 
 
-
+# REFERENCES:
+ * [1]
+*  [2]https://raymondhandling.com/dictionary/belt-conveyor/
+*  [3]https://raymondhandling.com/wp-content/uploads/2015/03/Belt_conveyor.jpg
+*  [4]https://www.bigrentz.com/blog/forklift-type
+*  [5]https://s3-us-west-1.amazonaws.com/acropolis-wp-content-uploads/2018/09/warehouse-forklift.jpg
+*  [6]https://ellsenoverheadbridgecrane.com/electromagnetic-crane-working-principle/
+*  [7] https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfKnViazRUIdnTbKM-WZtZLIDYltWQDjUAubTaaDnwTZcgDULO
+*  [8]https://science.howstuffworks.com/robot2.htm
+*  [9]https://cdn.hswstatic.com/gif/robot-car.jpg
 
 
 
