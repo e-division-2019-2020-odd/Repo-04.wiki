@@ -15,7 +15,6 @@
 | 10.|Would you like to have a extra storage space in the machine?|Yes,i would like to have a extra storage space in order to store any neccesary things required in case of emergency.|Function|
 | 11.|How should the machine perform loading and unloading according to u?| i need my work done in short time so once the instruction given it should automatically perform all the functions and stop once unloading is completely is done.|Objective|
 | 12.|Would like to have a weight limit indicator?|Ofcourse it would make my work easier so that i will not have to weigh it before i instruct the machine to load and unload.|Function|
-| 13.|How many goods,boxes,or ganny bags do you want the machine to lift at once?|At once the machine lift 2-3
-boxes or ganny bags.|Function|
+| 13.|How many goods,boxes,or ganny bags do you want the machine to lift at once?|At once the machine should lift 2-3boxes or ganny bags.|Function|
 | 14.|Would you like to have a alaram system to indicate once the work is done?|yes,i would like to have alaram system since its good if i get a indication so that i instruct the machine for next work. |Function|
 | 15.|Do you want the machine to perform any other functions other than these?|yes,it would the best use of machine if few brushes and soft sponges are attached near the moving base so that the floor also gets cleaned along with loading and unloading work.On the whole a multitasking machine with good motile strength and flawlessness is required.|Function|
