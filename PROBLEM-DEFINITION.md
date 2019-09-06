@@ -1,7 +1,7 @@
 ##   **ENGINEERS**: ABHISHEK KULKARNI,KARTHIK NAIK,B GANESH,VAISHNAVI HULMANI
 ##    **USERS**: INDUSTRIES,GOODS ENTERPRISES AND FACTORIES(manfacturing sectors)
 
-| S.L.NO|QUESTIONS|ANSWERS|DHH|
+| S.L.NO|QUESTIONS|ANSWERS|OBJECTIVE/CONSTRAINTS/FUNCTIONS|
 |--|--|--|--|
 | 1.| May i know what is your need or requirements ?|i need a machine which would help me to lift,load and unload goods by itself so that it would reduce my work.|Objective|
 | 2.| What kind of goods should the machine load and unload?| the goods packed in boxes,ganny bags,huge rolls,etc.|Objective|
