@@ -15,15 +15,15 @@
 
 # THE EXISTING SOLUTIONS FOR LOADING UNLOADING BOT
 
-### * Robotic arms
-### * conveyor belts
+### *  Robotic arms
+### *  conveyor belts
 ### * forklifts
-### * hydraulic lifts
-### * suction lifts
-### * electromagnetic cranes
+### *  hydraulic lifts 
+### *  integrated robot for chuck work
+### *   electromagnetic cranes
 #  1. CONVEYOR BELTS:
 
-  ###  Belt conveyors are One of the basic tools in material handling industry,these are most commonly used in transportation of heavy loads.conveyors system allows quick and efficient transportation for a wide variety of material ,which make them very popular in material handling and packaging industries.[2]
+*  ###  Belt conveyors are One of the basic tools in material handling industry,these are most commonly used in transportation of heavy loads.conveyors system allows quick and efficient transportation for a wide variety of material ,which make them very popular in material handling and packaging industries.[2]
                  
  ![](https://raymondhandling.com/wp-content/uploads/2015/03/Belt_conveyor.jpg)  
           fig. [3] 
@@ -50,78 +50,18 @@ fig[6]
 
  ## Working of robotic arm :https://youtu.be/nvrV4boPDOg
 fig [8]
-
-
-
-# REFERENCES:
-*  [1]https://raymondhandling.com/dictionary/belt-conveyor/
-*  [2]https://raymondhandling.com/wp-content/uploads/2015/03/Belt_conveyor.jpg
-*  [3]https://www.bigrentz.com/blog/forklift-type
-*  [4]https://s3-us-west-1.amazonaws.com/acropolis-wp-content-uploads/2018/09/warehouse-forklift.jpg
-*  [5]https://ellsenoverheadbridgecrane.com/electromagnetic-crane-working-principle/
-*  [6] https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfKnViazRUIdnTbKM-WZtZLIDYltWQDjUAubTaaDnwTZcgDULO
-*  [7]https://science.howstuffworks.com/robot2.htm
-*  [8]https://cdn.hswstatic.com/gif/robot-car.jpg
-   [9]https://howtomechatronics.com
-   [10]https://howtomechatronics.com/wp-content/uploads/2018/09/DIY-Arduino-Robot-Arm-with-Smartphone-Control-600x337.jpg
-   [11]https://howtomechatronics.com/wp-content/uploads/2019/07/Arduino-Robot-Arm-and-Mecanum-Wheels-Robot-Circuit-Diagram.png
-   [12]
-   [13]
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-### 5. INTEGRATED ROBOT SYSTEM FOR CHUCK WORK .****
+### 5. INTEGRATED ROBOT SYSTEM FOR CHUCK WORK:
 ![](https://www.fanuc.eu/~/media/corporate/products/robots/m10/m10-10m/400x400/m-10ia-10m-indutrial-robot-banner.jpg)
+fig[9]
 ### This robot takes a raw workpiece from the rack and brings it to the first chuck after the doors are already opened automatically. When the operations are performed in both chucks, the robot arm removes the finished workpiece from the second chuck and places it on the IRS-CW. This cycle goes on repeating itelf.
 ### The robot is a 6-axis industrial model with an integrated construction. This means that all control cables are built into in the arm to facilitate the movement.It takes about 5 minutes for setting the automatic loading and unloading of a new workpiece.
 ### The robot can be used for a workpiece of maximum weight 50 kg.
 
 ### Components:-
 ### * Two grippers- One gripper for the raw product and one gripper for the finished product.
-### * Recieving Tray[8]
+### * Recieving Tray[10]
 
-# COMPONENTS AND SUB COMPONENETS USED
+# COMPONENTS AND SUB COMPONENETS USED:
 
 
  |SL NO       |MECHANICAL/ELECTRICAL COMPONENTS     |WORKING PRINCIPLE     |LINKS         |
@@ -133,15 +73,15 @@ fig [8]
 
 # DIY PROJECTS:
 ## 1.Arduino Robot Arm with Smartphone Control:
-###  When it comes to automated manufacturing, robot arms play big role with so many applications. They are often used for welding, assembling, packing, painting, pick and place tasks and much more. This Arduino project is actually a robotic arm made out of 3D printed parts, servo motors joints and controlled using an Arduino Nano. What’s even cooler we can control the robot arm wirelessly via a smartphone and a custom build Android application.[9]
+###  When it comes to automated manufacturing, robot arms play big role with so many applications. They are often used for welding, assembling, packing, painting, pick and place tasks and much more. This Arduino project is actually a robotic arm made out of 3D printed parts, servo motors joints and controlled using an Arduino Nano. What’s even cooler we can control the robot arm wirelessly via a smartphone and a custom build Android application.[11]
 ![](https://howtomechatronics.com/wp-content/uploads/2018/09/DIY-Arduino-Robot-Arm-with-Smartphone-Control-600x337.jpg)
-Fig[10]
+Fig[12]
 ### The robot arm has 5 degrees of freedom, so we need 5 servo motors, plus an additional servo for the gripper mechanism. For the communication with the smartphone we use the HC-05 Bluetooth module
 
 ## Arduino Robot Circuit Diagram:
 ### Here’s the circuit diagram of this project and how everything needs to be connected.
 ![](https://howtomechatronics.com/wp-content/uploads/2019/07/Arduino-Robot-Arm-and-Mecanum-Wheels-Robot-Circuit-Diagram.png)
-fig[11]
+fig[13]
 # components required[11]:
 * ###  Stepper Motor – NEMA 17 
 * ###  DRV8825 Stepper Driver
@@ -157,8 +97,7 @@ fig[11]
 ###  * it can shift load from one place to another place easily.
 ###  * we can control it by using mobile application.
 ###  * it requires less space.
- ## application to control:
-	https://howtomechatronics.com/projects/arduino-robot-arm-and-mecanum-wheels-platform-automatic-operation/#unlock
+ ## application to control:https://howtomechatronics.com/projects/arduino-robot-arm-and-mecanum-wheels-platform-automatic-operation/#unlock
 
 ## COST ESTIMATION:
 |component|cost in rupees|
@@ -175,4 +114,18 @@ fig[11]
 
 
 
-2.
+
+# REFERENCES:
+  * [1]https://raymondhandling.com/dictionary/belt-conveyor/
+*   [2]https://raymondhandling.com/wp-content/uploads/2015/03/Belt_conveyor.jpg
+*   [3]https://www.bigrentz.com/blog/forklift-type
+*   [4]https://s3-us-west-1.amazonaws.com/acropolis-wp-content-uploads/2018/09/warehouse-forklift.jpg
+*   [5]https://ellsenoverheadbridgecrane.com/electromagnetic-crane-working-principle/
+*   [6] https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfKnViazRUIdnTbKM-WZtZLIDYltWQDjUAubTaaDnwTZcgDULO
+*   [7]https://science.howstuffworks.com/robot2.htm
+*   [8]https://cdn.hswstatic.com/gif/robot-car.jpg
+*    [9]
+*    [10]
+*    [11]https://howtomechatronics.com
+*    [12]https://howtomechatronics.com/wp-content/uploads/2018/09/DIY-Arduino-Robot-Arm-with-Smartphone-Control-600x337.jpg
+*    [13]https://howtomechatronics.com/wp-content/uploads/2019/07/Arduino-Robot-Arm-and-Mecanum-Wheels-Robot-Circuit-Diagram.png
