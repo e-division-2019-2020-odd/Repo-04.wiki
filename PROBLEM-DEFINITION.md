@@ -18,3 +18,6 @@
 | 13.|How many goods,boxes,or ganny bags do you want the machine to lift at once?|At once the machine should lift 2-3boxes or ganny bags.|Function|
 | 14.|Would you like to have a alaram system to indicate once the work is done?|yes,i would like to have alaram system since its good if i get a indication so that i instruct the machine for next work. |Function|
 | 15.|Do you want the machine to perform any other functions other than these?|yes,it would the best use of machine if few brushes and soft sponges are attached near the moving base so that the floor also gets cleaned along with loading and unloading work.On the whole a multitasking machine with good motile strength and flawlessness is required.|Function|
+
+# FRAMING OBJECTIVES:
+
