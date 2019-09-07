@@ -26,38 +26,49 @@
  ![](https://raymondhandling.com/wp-content/uploads/2015/03/Belt_conveyor.jpg)  
           fig. [3] 
  
-## working and its components:https://youtu.be/aHeUEnUZDA8
+## working :https://youtu.be/aHeUEnUZDA8
+## components required:### leg support, running belt, conveyor side frames, pulley, rollers, conveyor belt,optional inverter variable speed with on/off switch, conveyor motor.
 
+## advantages:
+
+### * It is one of the cheapest ways to move material long distances.
+### * The material can be visible on the belt while being conveyed.
+### * Belts can be loaded virtually any place along the belt.
+### * The belt can have “trippers” to unload the belt almost any place.
+### * Belt conveyors can have metal separators designed in.
+### * Weigh belt sections can be added for continuous product weighing.
+### * Belt conveyors can pivot at one end allowing the discharge to be moved over an arc (radial stacking).
+### * Belts can have sidewalls added to stop product spillage. [4]
 ## 2.FORKLIFTS:
-###  Forklifts are one of the most powerful vehicles for builders. Whether you need to move heavy loads in a warehouse or construction field, forklifts can safely lift objects which  humans cannot.[4]
+###  Forklifts are one of the most powerful vehicles for builders. Whether you need to move heavy loads in a warehouse or construction field, forklifts can safely lift objects which  humans cannot.[5]
 ![](https://s3-us-west-1.amazonaws.com/acropolis-wp-content-uploads/2018/09/warehouse-forklift.jpg)
-fig[5]
+fig[6]
 ### WORKING OF FORKLIFTS:https://youtu.be/95kb-PcPYsM
 
 ## 3.ELECTROMAGNETIC CRANES:
- ### Electromagnetic Crane is a kind of lifting machine that uses electromagnetic principles to carry loads such as steels. The main part of the electromagnetic crane is the magnet. Switch on the current, the electromagnet steel items to absorb, transport to the designated place. Cut off the current, the magnetism disappears, and the steel stuff comes down. Electromagnetic crane is very convenient to use, but it must be used with the current. It can be used in waste steel recovery department and steelmaking workshop.[6]
+ ### Electromagnetic Crane is a kind of lifting machine that uses electromagnetic principles to carry loads such as steels. The main part of the electromagnetic crane is the magnet. Switch on the current, the electromagnet steel items to absorb, transport to the designated place. Cut off the current, the magnetism disappears, and the steel stuff comes down. Electromagnetic crane is very convenient to use, but it must be used with the current. It can be used in waste steel recovery department and steelmaking workshop.[8]
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfKnViazRUIdnTbKM-WZtZLIDYltWQDjUAubTaaDnwTZcgDULO)
-fig[6]
+fig[9]
 
  ## WORKING:https://youtu.be/-Rh5bsUJYw4
 
 ## 4 .ROBOTIC ARMS:
 
-   ### A typical robotic arm is made up of seven metal segments, joined by six joints. The computer controls the robot by rotating individual step motors connected to each.industrial robots are automated,programmable and capable of movement 0n three or more axis.they can assist in material handling.[7]
+   ### A typical robotic arm is made up of seven metal segments, joined by six joints. The computer controls the robot by rotating individual step motors connected to each.industrial robots are automated,programmable and capable of movement 0n three or more axis.they can assist in material handling.[10]
 ![](https://cdn.hswstatic.com/gif/robot-car.jpg)
 
  ## Working of robotic arm :https://youtu.be/nvrV4boPDOg
-fig [8]
+fig [11]
 ### 5. INTEGRATED ROBOT SYSTEM FOR CHUCK WORK:
 ![](https://www.fanuc.eu/~/media/corporate/products/robots/m10/m10-10m/400x400/m-10ia-10m-indutrial-robot-banner.jpg)
-fig[9]
+fig[12]
 ### This robot takes a raw workpiece from the rack and brings it to the first chuck after the doors are already opened automatically. When the operations are performed in both chucks, the robot arm removes the finished workpiece from the second chuck and places it on the IRS-CW. This cycle goes on repeating itelf.
 ### The robot is a 6-axis industrial model with an integrated construction. This means that all control cables are built into in the arm to facilitate the movement.It takes about 5 minutes for setting the automatic loading and unloading of a new workpiece.
 ### The robot can be used for a workpiece of maximum weight 50 kg.
 
 ### Components:-
 ### * Two grippers- One gripper for the raw product and one gripper for the finished product.
-### * Recieving Tray[10]
+### * Recieving Tray[13]
 
 # COMPONENTS AND SUB COMPONENETS USED:
 
@@ -71,15 +82,15 @@ fig[9]
 
 # DIY PROJECTS:
 ## 1.Arduino Robot Arm with Smartphone Control:
-###  When it comes to automated manufacturing, robot arms play big role with so many applications. They are often used for welding, assembling, packing, painting, pick and place tasks and much more. This Arduino project is actually a robotic arm made out of 3D printed parts, servo motors joints and controlled using an Arduino Nano. What’s even cooler we can control the robot arm wirelessly via a smartphone and a custom build Android application.[11]
+###  When it comes to automated manufacturing, robot arms play big role with so many applications. They are often used for welding, assembling, packing, painting, pick and place tasks and much more. This Arduino project is actually a robotic arm made out of 3D printed parts, servo motors joints and controlled using an Arduino Nano. What’s even cooler we can control the robot arm wirelessly via a smartphone and a custom build Android application.[14]
 ![](https://howtomechatronics.com/wp-content/uploads/2018/09/DIY-Arduino-Robot-Arm-with-Smartphone-Control-600x337.jpg)
-Fig[12]
+Fig[15]
 ### The robot arm has 5 degrees of freedom, so we need 5 servo motors, plus an additional servo for the gripper mechanism. For the communication with the smartphone we use the HC-05 Bluetooth module
 
 ## Arduino Robot Circuit Diagram:
 ### Here’s the circuit diagram of this project and how everything needs to be connected.
 ![](https://howtomechatronics.com/wp-content/uploads/2019/07/Arduino-Robot-Arm-and-Mecanum-Wheels-Robot-Circuit-Diagram.png)
-fig[13]
+fig[16]
 # components required[11]:
 * ###  Stepper Motor – NEMA 17 
 * ###  DRV8825 Stepper Driver
@@ -114,16 +125,19 @@ fig[13]
 
 
 # REFERENCES:
-  * [1]https://raymondhandling.com/dictionary/belt-conveyor/
-*   [2]https://raymondhandling.com/wp-content/uploads/2015/03/Belt_conveyor.jpg
-*   [3]https://www.bigrentz.com/blog/forklift-type
-*   [4]https://s3-us-west-1.amazonaws.com/acropolis-wp-content-uploads/2018/09/warehouse-forklift.jpg
-*   [5]https://ellsenoverheadbridgecrane.com/electromagnetic-crane-working-principle/
-*   [6] https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfKnViazRUIdnTbKM-WZtZLIDYltWQDjUAubTaaDnwTZcgDULO
-*   [7]https://science.howstuffworks.com/robot2.htm
-*   [8]https://cdn.hswstatic.com/gif/robot-car.jpg
-*    [9]
-*    [10]
-*    [11]https://howtomechatronics.com
-*    [12]https://howtomechatronics.com/wp-content/uploads/2018/09/DIY-Arduino-Robot-Arm-with-Smartphone-Control-600x337.jpg
-*    [13]https://howtomechatronics.com/wp-content/uploads/2019/07/Arduino-Robot-Arm-and-Mecanum-Wheels-Robot-Circuit-Diagram.png
+*   [1]
+*   [2]https://raymondhandling.com/dictionary/belt-conveyor/
+*   [3]https://raymondhandling.com/wp-content/uploads/2015/03/Belt_conveyor.jpg
+*   [4]http://www.thomasandmuller.com/products/belt-conveyors/
+*   [5]https://www.bigrentz.com/blog/forklift-type
+*   [6]https://s3-us-west-1.amazonaws.com/acropolis-wp-content-uploads/2018/09/warehouse-forklift.jpg
+*   [7]
+*   [8]https://ellsenoverheadbridgecrane.com/electromagnetic-crane-working-principle/
+*   [9] https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfKnViazRUIdnTbKM-WZtZLIDYltWQDjUAubTaaDnwTZcgDULO
+*   [10]https://science.howstuffworks.com/robot2.htm
+*   [11]https://cdn.hswstatic.com/gif/robot-car.jpg
+*    [12]
+*    [13]
+*    [14]https://howtomechatronics.com
+*    [15]https://howtomechatronics.com/wp-content/uploads/2018/09/DIY-Arduino-Robot-Arm-with-Smartphone-Control-600x337.jpg
+*    [16]https://howtomechatronics.com/wp-content/uploads/2019/07/Arduino-Robot-Arm-and-Mecanum-Wheels-Robot-Circuit-Diagram.png
