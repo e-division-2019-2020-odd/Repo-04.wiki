@@ -26,11 +26,19 @@
 ### * It should be flawless,strong, movable,quick, should have good strength and capacity to lift required goods provided the goods is within weigth limit.
 ### * The machine should be semi-automatic and power efficient.
 
-# PRIORITY TABLE.
- |Objectives|Movable|quick enough|good strength & capacity|Power efficient|Score|
-|--|--|--|--|--|--|
+# PRIORITY OBJECTIVE TABLE.
+
+  |Objectives| Movable|quick enough|good strength & capacity|Power efficient|Score|
+ |--|--|--|--|--|--|
  |Movable|****|1|0|0|
- |quick enough|1|****|0|0|
- |good strength and capacity|
- |Power efficient|
+ |quick enough|1|****|0|0|  
+ |good strength and capacity|1|1|****|0|
+ |Power efficient|1|1|1|****|
+
+# VERSION 1.1
+
+ ##   To design a loading and unloading machine which loads and unloads goods like boxes,ganny bags,huge rolls,etc wich should be flawless,strong,movable,quick enough and shpould have good strength and capacity.Mainly it should be semi-automatic and power efficient.
+
+# CONSTRAINTS
+
 
