@@ -27,7 +27,8 @@
           fig. [3] 
  
 ## working :https://youtu.be/aHeUEnUZDA8
-## components required:leg support, running belt, conveyor side frames, pulley, rollers, conveyor belt,optional inverter variable speed with on/off switch, conveyor motor.
+## components required:
+### leg support, running belt, conveyor side frames, pulley, rollers, conveyor belt,optional inverter variable speed with on/off switch, conveyor motor.
 
 ## advantages:
 
@@ -44,14 +45,12 @@
 ![](https://s3-us-west-1.amazonaws.com/acropolis-wp-content-uploads/2018/09/warehouse-forklift.jpg)
 fig[6]
 ### WORKING OF FORKLIFTS:https://youtu.be/95kb-PcPYsM
-## components: cab,carriage,mast,load backrest,forklift,overhead guard,tires,counter weightbattery,stater,dynamo.
+## components:
+ ### cab,carriage,mast,load backrest,forklift,overhead guard,tires,counter weightbattery,stater,dynamo.
 ## advantages:
 ### * The use of forklifts allows companies to easily move goods around. 
 ### * It eliminates the need for manpower and reduces the amount of time required to move goods.
 ### *  Forklifts also allow companies to move things up and down to higher locations than what could be reached by hand.[7]
-
-
-
 
 ## 3.ELECTROMAGNETIC CRANES:
  ### Electromagnetic Crane is a kind of lifting machine that uses electromagnetic principles to carry loads such as steels. The main part of the electromagnetic crane is the magnet. Switch on the current, the electromagnet steel items to absorb, transport to the designated place. Cut off the current, the magnetism disappears, and the steel stuff comes down. Electromagnetic crane is very convenient to use, but it must be used with the current. It can be used in waste steel recovery department and steelmaking workshop.[8]
@@ -73,17 +72,26 @@ fig[9]
 ![](https://cdn.hswstatic.com/gif/robot-car.jpg)
 fig[12]
  ## Working of robotic arm :https://youtu.be/nvrV4boPDOg
+## components:
+### Controllers,Arms,End Effector,Drives,Sensors.[13]
+## advantages:
+### * They can manipulate objects a small as a iPhone screw and at the same time move entire Tesla Model 3s across production lines.
+### * They can move in up to 7 DOF (degrees of freedom) which is the same as your hand+arm. And they can reach their backs, you can’t.
+### * They can lift 100 kg dumb bells 24/7 without resting.
+### * They can work on Mars.
+### * They work on electricity, supplied from portable batteries to generators.[14]
 
-### 5. INTEGRATED ROBOT SYSTEM FOR CHUCK WORK:
+
+##  5. INTEGRATED ROBOT SYSTEM FOR CHUCK WORK:
 ![](https://www.fanuc.eu/~/media/corporate/products/robots/m10/m10-10m/400x400/m-10ia-10m-indutrial-robot-banner.jpg)
-fig[13]
+fig[15]
 ### This robot takes a raw workpiece from the rack and brings it to the first chuck after the doors are already opened automatically. When the operations are performed in both chucks, the robot arm removes the finished workpiece from the second chuck and places it on the IRS-CW. This cycle goes on repeating itelf.
 ### The robot is a 6-axis industrial model with an integrated construction. This means that all control cables are built into in the arm to facilitate the movement.It takes about 5 minutes for setting the automatic loading and unloading of a new workpiece.
 ### The robot can be used for a workpiece of maximum weight 50 kg.
 
-### Components:-
+##  Components:-
 ### * Two grippers- One gripper for the raw product and one gripper for the finished product.
-### * Recieving Tray[14]
+### * Recieving Tray[16]
 
 # COMPONENTS AND SUB COMPONENETS USED:
 
@@ -97,16 +105,16 @@ fig[13]
 
 # DIY PROJECTS:
 ## 1.Arduino Robot Arm with Smartphone Control:
-###  When it comes to automated manufacturing, robot arms play big role with so many applications. They are often used for welding, assembling, packing, painting, pick and place tasks and much more. This Arduino project is actually a robotic arm made out of 3D printed parts, servo motors joints and controlled using an Arduino Nano. What’s even cooler we can control the robot arm wirelessly via a smartphone and a custom build Android application.[15]
+###  When it comes to automated manufacturing, robot arms play big role with so many applications. They are often used for welding, assembling, packing, painting, pick and place tasks and much more. This Arduino project is actually a robotic arm made out of 3D printed parts, servo motors joints and controlled using an Arduino Nano. What’s even cooler we can control the robot arm wirelessly via a smartphone and a custom build Android application.[17]
 ![](https://howtomechatronics.com/wp-content/uploads/2018/09/DIY-Arduino-Robot-Arm-with-Smartphone-Control-600x337.jpg)
-Fig[16]
+Fig[18]
 ### The robot arm has 5 degrees of freedom, so we need 5 servo motors, plus an additional servo for the gripper mechanism. For the communication with the smartphone we use the HC-05 Bluetooth module
 
 ## Arduino Robot Circuit Diagram:
 ### Here’s the circuit diagram of this project and how everything needs to be connected.
 ![](https://howtomechatronics.com/wp-content/uploads/2019/07/Arduino-Robot-Arm-and-Mecanum-Wheels-Robot-Circuit-Diagram.png)
-fig[17]
-# components required[15]:
+fig[19]
+# components required[17]:
 * ###  Stepper Motor – NEMA 17 
 * ###  DRV8825 Stepper Driver
 * ###  MG996R Servo Motor 
@@ -152,8 +160,10 @@ fig[17]
 *   [10]http://quick-answer.net/2016/09/04/advantages_of_electromagnetic_crane.html
 *   [11]https://science.howstuffworks.com/robot2.htm
 *   [12]https://cdn.hswstatic.com/gif/robot-car.jpg
-*    [13]
-*    [14]
-*    [15]https://howtomechatronics.com
-*    [16]https://howtomechatronics.com/wp-content/uploads/2018/09/DIY-Arduino-Robot-Arm-with-Smartphone-Control-600x337.jpg
-*    [17]https://howtomechatronics.com/wp-content/uploads/2019/07/Arduino-Robot-Arm-and-Mecanum-Wheels-Robot-Circuit-Diagram.png
+*   [13]https://itstillworks.com/parts-robotic-arm-5913826.html
+*   [14]https://www.quora.com/What-are-the-advantages-of-a-robotic-arm
+*   [15]
+*   [16]
+*   [17]https://howtomechatronics.com
+*   [18]https://howtomechatronics.com/wp-content/uploads/2018/09/DIY-Arduino-Robot-Arm-with-Smartphone-Control-600x337.jpg
+*   [19]https://howtomechatronics.com/wp-content/uploads/2019/07/Arduino-Robot-Arm-and-Mecanum-Wheels-Robot-Circuit-Diagram.png
