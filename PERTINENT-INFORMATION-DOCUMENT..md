@@ -145,6 +145,56 @@ fig[19]
 |total|4010|
 
 
+# 2.Remote Controlled Arduino Forklift via bluetooth
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/IMG_20190908_023029.jpg?raw=true)
+
+[20]
+
+This is a basic model of a forklift (a type of loading and unloading machine) which can be used to lift light objects.
+## Working and Mechanism:
+https://www.youtube.com/watch?v=_YNgo8A7p8A&feature=youtu.be
+## Arduino Circuit System:
+![](https://github.com/leonvandenbeukel/ForkLift/raw/master/Drawing/Schema.png)
+[21]
+## Components used are:-
+1. Arduino Mega
+1. 3x Smart Car Robot Motor
+1. 4x Smart Car Robot Wheel
+1. 2x Small Servo SG90
+1. 2x Small H-Bridge L298N
+1. Bluetooth module: HC-05
+1. 3x 11x4 mm Bearing
+1. 7.4V LiPo Battery
+1. 15x15mm Square aluminium tube (2x20cm, 2x14cm)
+1. 10mm Round aluminium tube (2x20cm)
+1. GT2 Belt approx. 40cm
+1. Plywood 4mm
+1. M3 screws and nuts
+
+[21]
+
+## Advantages:
+1. It is portable.
+1. It can controlled through mobile without using wires.
+
+Cost Estimation:
+
+| Parts | Cost in rupees |
+| ----- | ---- |
+| Arduino Mega | 750 |
+| 3x Smart Car Robot Motor | 3x140 = 480 |
+| 4x Smart Car Robot Wheel | 4x150 = 600 |
+| 2x Small Servo SG90| 2x110 = 220|
+| Bluetooth module: HC-05 | 240 |
+| 3x 11x4 mm Bearing | 100 |
+| 7.4V LiPo Battery | 900 |
+| 15x15mm Square aluminium tube (2x20cm, 2x14cm) | 15x30 = 450 |
+| 10mm Round aluminium tube (2x20cm) | 100  |
+| GT2 Belt approx. 40cm | 250 |
+| Plywood 4mm |  100 |
+| M3 screws and nuts | 150 |
+| Total | 4340 |
+
 
 
 # REFERENCES:
@@ -167,3 +217,5 @@ fig[19]
 *   [17]https://howtomechatronics.com
 *   [18]https://howtomechatronics.com/wp-content/uploads/2018/09/DIY-Arduino-Robot-Arm-with-Smartphone-Control-600x337.jpg
 *   [19]https://howtomechatronics.com/wp-content/uploads/2019/07/Arduino-Robot-Arm-and-Mecanum-Wheels-Robot-Circuit-Diagram.png
+*   [20]https://www.youtube.com/watch?v=_YNgo8A7p8A&feature=youtu.be
+*   [21]https://github.com/leonvandenbeukel/ForkLift
