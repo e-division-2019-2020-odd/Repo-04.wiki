@@ -27,10 +27,10 @@
 ### * The machine should be semi-automatic and power efficient.
 
 # PRIORITY TABLE.
-## |Objectives|Movable|quick enough|good strength & capacity|Power efficient|Score|
+ |Objectives|Movable|quick enough|good strength & capacity|Power efficient|Score|
 |--|--|--|--|--|--|
-## |Movable|****|1|0|0|
-## |quick enough|1|****|0|0|
-## |good strength and capacity|
-## |Power efficient|
+ |Movable|****|1|0|0|
+ |quick enough|1|****|0|0|
+ |good strength and capacity|
+ |Power efficient|
 
