@@ -7,7 +7,7 @@
 | 2.| What kind of goods should the machine load and unload?| the goods packed in boxes,ganny bags,huge rolls,etc.|Objective|
 | 3.| How much weight lifting capacity should the machine have?|i want the machine that would lift  about 50-60 kg at a time.| Constraint|
 | 4.|What is ur budget constraint for the machine?| my budget is around 50,000-70,000 INR.| Constraint|
-| 5.| What should be the mode of instruction?| i need buttons and control rods as mode of instruction.|Objective |
+| 5.| What should be the mode of instruction?| i need buttons and control rods as mode of instruction.|Function|*  |
 | 6.|Within what time do you want me to deliver the machine?| i need it within 3-4 weeks.|Constraint|
 | 7.| what kind of loading and unloading machine u prefer?| i prefer to have a semi-automatic loading and unloading machine.|Objective|
 | 8.|According to u,what should be the size of the machine?|i would like to have a machine of 12ft in length,5ft breadth and 6 ft width.|Constraint|
@@ -20,4 +20,17 @@
 | 15.|Do you want the machine to perform any other functions other than these?|yes,it would the best use of machine if few brushes and soft sponges are attached near the moving base so that the floor also gets cleaned along with loading and unloading work.On the whole a multitasking machine with good motile strength and flawlessness is required.|Function|
 
 # FRAMING OBJECTIVES:
+
+### * To design a machine which helps in lifting,loading and unloading goods.
+### * It should load and unload goods like boxes,ganny bags and huge rolls.
+### * It should be flawless,strong, movable,quick, should have good strength and capacity to lift required goods provided the goods is within weigth limit.
+### * The machine should be semi-automatic and power efficient.
+
+# PRIORITY TABLE.
+## |Objectives|Movable|quick enough|good strength & capacity|Power efficient|Score|
+|--|--|--|--|--|--|
+## |Movable|****|1|0|0|
+## |quick enough|1|****|0|0|
+## |good strength and capacity|
+## |Power efficient|
 
