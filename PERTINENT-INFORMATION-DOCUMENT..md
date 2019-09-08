@@ -235,7 +235,7 @@ https://www.youtube.com/watch?v=KyipjizhbBA
 
 
 ## Components:
-### * Chassics
+### * Chassis
 ### * motor
 ### * screws and nuts
 ### * wheels 
