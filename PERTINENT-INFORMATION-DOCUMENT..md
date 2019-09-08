@@ -332,8 +332,8 @@ https://www.youtube.com/watch?v=Do0a46PudbE
 *   [12]https://cdn.hswstatic.com/gif/robot-car.jpg
 *   [13]https://itstillworks.com/parts-robotic-arm-5913826.html
 *   [14]https://www.quora.com/What-are-the-advantages-of-a-robotic-arm
-*   [15]
-*   [16]
+*   [15]https://www.fanuc.eu/uk/en/customer-cases/automatic-loading-and-unloading
+*   [16]https://www.fanuc.eu/uk/en/customer-cases/automatic-loading-and-unloading
 *   [17]https://howtomechatronics.com
 *   [18]https://howtomechatronics.com/wp-content/uploads/2018/09/DIY-Arduino-Robot-Arm-with-Smartphone-Control-600x337.jpg
 *   [19]https://howtomechatronics.com/wp-content/uploads/2019/07/Arduino-Robot-Arm-and-Mecanum-Wheels-Robot-Circuit-Diagram.png
