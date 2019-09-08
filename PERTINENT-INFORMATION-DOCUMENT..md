@@ -234,6 +234,12 @@ https://www.youtube.com/watch?v=_YNgo8A7p8A&feature=youtu.be
 ## Working
 https://www.youtube.com/watch?v=KyipjizhbBA
 
+## Advantages:
+### * This machine not only loads and unloads but it is also an idea to learn programming fot beginners.
+### * The MegaPi of this robot is powerful and the mainboard based on aurdino is compact.
+### * It has a inbuild wireless bluetooth connection which makes controlling easier.
+### * This set is comprised of aluminium mechanical parts that are durable and corrosion resistant.
+
 
 ## Components:
 ### * Chassis
@@ -289,3 +295,4 @@ https://www.youtube.com/watch?v=KyipjizhbBA
 *   [20]https://www.youtube.com/watch?v=_YNgo8A7p8A&feature=youtu.be
 *   [21]https://github.com/leonvandenbeukel/ForkLift
 *   [22]https://www.makeblock.com/project/ultimate-robot-kit
+*   [23]https://www.studica.com/blog/makeblock-ultimate-2-robotics
