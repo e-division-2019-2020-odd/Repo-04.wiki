@@ -143,7 +143,7 @@ fig[19]
 * ###  Li-Po battery 
 * ###  Arduino Mega Board.
 
-# Mechanism:https://www.youtube.com/watch?v=_B3gWd3A_SI	
+ ## Mechanism:https://www.youtube.com/watch?v=_B3gWd3A_SI	
 
 ## Advantages:
 ###  * it can shift load from one place to another place easily.
@@ -190,16 +190,13 @@ https://www.youtube.com/watch?v=_YNgo8A7p8A&feature=youtu.be
 ###  *  10mm Round aluminium tube (2x20cm)
 ###  *  GT2 Belt approx. 40cm
 ###  *  Plywood 4mm
-###  *  M3 screws and nuts
-
-[21]
+###  *  M3 screws and nuts[21]
 
 ## Advantages:
 ### *  It is portable.
 ### *  It can controlled through mobile without using wires.
 
-# Cost Estimation:
-
+##  Cost Estimation:
 | Parts | Cost in rupees |
 | ----- | ---- |
 | Arduino Mega | 750 |
