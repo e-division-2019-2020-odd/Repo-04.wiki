@@ -278,7 +278,7 @@ https://www.youtube.com/watch?v=KyipjizhbBA
 
 [24]
 
-This is a robotic arm which is powered by a hydraulic system.Due to hydraulic system we can see that a single cup of water can lift a bottle and builds an incredible robotic arm that is controlled by special levers and moves without the use electricity.
+This is a robotic arm which is powered by a hydraulic system.Due to hydraulic system we can see that a single cup of water can lift a bottle and build an incredible robotic arm which is controlled by special levers and moves without the use electricity.
 
 ## Design of Body Parts:-
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/2.PNG?raw=true)
