@@ -114,7 +114,7 @@ fig[15]
 
 # COMPONENTS AND SUB COMPONENETS USED:
 
-
+                                      Tab 1
  |SL NO       |MECHANICAL/ELECTRICAL COMPONENTS     |WORKING PRINCIPLE     |LINKS         |
  |--|--|--|--|
    |1|  motors,battery,conveyor belts,automated sensors         | here the sacks are sensed and loaded to the vehicle using the conveyor belts and the automated sensing machines which senses the sacks.        |https://www.youtube.com/watch?v=U7_lxH-qB5I     | 
@@ -225,11 +225,11 @@ https://www.youtube.com/watch?v=_YNgo8A7p8A&feature=youtu.be
 ![](http://learn.makeblock.com/cn/wp-content/uploads/2016/01/ultimate_wiring_1.jpg)
 
  ## Features:
-###    Great for learning robotics, electronics and Arduino programming
-###    Build more than 10 robotic projects
-###    Aluminum extrusion structure
-###    Easy wiring, no soldering required
-###    Bluetooth connection enables you to control the robot with your smartphone or tablet beginners to explore the robotic world or experts to build complex robots.[22]
+* ###    Great for learning robotics, electronics and Arduino programming
+* ###    Build more than 10 robotic projects
+* ###    Aluminum extrusion structure
+* ###    Easy wiring, no soldering required
+* ###    Bluetooth connection enables you to control the robot with your smartphone or tablet beginners to explore the robotic world or experts to build complex robots.[22]
  
 ## Working
 https://www.youtube.com/watch?v=KyipjizhbBA
