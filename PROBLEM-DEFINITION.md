@@ -23,21 +23,21 @@
 
 ### * To design a machine which helps in lifting,loading and unloading goods.
 ### * It should load and unload goods like boxes,gunny bags and huge rolls.
-### * It should be flawless,strong, movable,quick, should have good strength and capacity to lift required goods provided the goods is within weight limit.
+### * It should be flawless,strong, durable, movable,quick, should have good strength and capacity to lift required goods provided the goods is within weight limit.
 ### * The machine should be semi-automatic and power efficient.
 
 # PRIORITY OBJECTIVE TABLE.
 
-  |Objectives| Movable|quick enough|good strength & capacity|Power efficient|Score|
+  |Objectives| Movable|Quick enough|Durable and strong|Power efficient|Score|
  |--|--|--|--|--|--|
  |Movable|****|1|0|0|1|
- |quick enough|1|****|0|0|1|  
- |good strength and capacity|1|1|****|0|2|
+ |Quick enough|1|****|0|0|1|  
+ |Durable and strong|1|1|****|0|2|
  |Power efficient|1|1|1|****|3|
 
 # VERSION 1.1
 
- ##   To design a loading and unloading machine which loads and unloads goods like boxes,gunny bags,huge rolls,etc which should be flawless,strong,movable,quick enough and should have good strength and capacity.Mainly it should be semi-automatic and power efficient.
+ ##   To design a loading and unloading machine which loads and unloads goods like boxes,gunny bags,huge rolls,etc which should be flawless,strong,durable,movable,quick enough and should have good strength and capacity.Mainly it should be semi-automatic and power efficient.
 
 # IDENTIFYING CONSTRAINTS:
 
@@ -48,7 +48,7 @@
 
 # VERSION 1.2
 
-## To design a loading and unloading machine which loads and unloads goods like boxes,gunny bags,huge rolls,etc which should be flawless,strong,movable,quick enough and should have good strength and capacity.Mainly it should be semi-automatic and power efficient. Client also wants the machine to be delivered within 3-4 weeks.According to him,the machine should be should load and unload about 50-60 kgs of weight. The budget constraint of the client is about 50,000-60,000 INR and the size of the machine should be about 12 ft in length,5 ft in breadth and 6 ft in width.
+## To design a loading and unloading machine which loads and unloads goods like boxes,gunny bags,huge rolls,etc which should be flawless,strong,durable,movable,quick enough and should have good strength and capacity.Mainly it should be semi-automatic and power efficient. Client also wants the machine to be delivered within 3-4 weeks.According to him,the machine should be should load and unload about 50-60 kgs of weight. The budget constraint of the client is about 50,000-60,000 INR and the size of the machine should be about 12 ft in length,5 ft in breadth and 6 ft in width.
 
 # ESTABLISHING FUNCTIONS:
 
@@ -63,7 +63,7 @@
 
 # VERSION 1.3
 
-## To design a loading and unloading machine which loads and unloads goods like boxes,gunny bags,huge rolls,etc which should be flawless,strong,movable,quick enough and should have good strength and capacity.Mainly it should be semi-automatic and power efficient. The machine should be delivered within 3-4 weeks.Accordingly,the machine should be able load and unload about 50-60 kilograms of weight. The budget constraint of the client is about 50,000-60,000 INR and the size of the machine should be about 12 ft in length,5 ft in breadth and 6 ft in width.The machine should have buttons and control rods as mode of instructions and it should also have speed adjustments.It should lift about 2-3 boxes or gunny bags at a time and should have extra space to store necessary things.The machine also comprises of weight limit indicator and a alarm to indicate once the work is done.As some additional feature the machine should comprise of few brushes and soft sponges at the base of the machine to clean the floor.
+## To design a loading and unloading machine which loads and unloads goods like boxes,gunny bags,huge rolls,etc which should be flawless,strong,durable,movable,quick enough and should have good strength and capacity.Mainly it should be semi-automatic and power efficient. The machine should be delivered within 3-4 weeks.Accordingly,the machine should be able load and unload about 50-60 kilograms of weight. The budget constraint of the client is about 50,000-60,000 INR and the size of the machine should be about 12 ft in length,5 ft in breadth and 6 ft in width.The machine should have buttons and control rods as mode of instructions and it should also have speed adjustments.It should lift about 2-3 boxes or gunny bags at a time and should have extra space to store necessary things.The machine also comprises of weight limit indicator and a alarm to indicate once the work is done.As some additional feature the machine should comprise of few brushes and soft sponges at the base of the machine to clean the floor.
 
 
 
