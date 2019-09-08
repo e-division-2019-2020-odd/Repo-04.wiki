@@ -19,7 +19,8 @@
 ### *  hydraulic lifts 
 ### *  integrated robot for chuck work
 ### *   electromagnetic cranes
-#  1. CONVEYOR BELTS:
+
+ ##  1. CONVEYOR BELTS:
 
   ###  Belt conveyors are One of the basic tools in material handling industry,these are most commonly used in transportation of heavy loads.conveyors system allows quick and efficient transportation for a wide variety of material ,which make them very popular in material handling and packaging industries.[2]
                  
@@ -248,8 +249,22 @@ https://www.youtube.com/watch?v=KyipjizhbBA
 ### * main control board(comprising of light sensor,IR sensor,buzzer and RGB led)
 ### * inbuild bluetooth(choice)
 
-
-
+## Cost Estimation
+|components|cost(rs)|
+|--|--|
+|chassis|700|
+|motor|550|
+|screws and nuts|200|
+|wheels|500|
+|line follower sensor|200|
+|RJ25 cable|300|
+|mini wheel|350|
+|Ultrasonic sensor|200|
+|brass stud|200|
+|battery|400|
+|main control board|400|
+|inbuild bluetooth|300|
+|Total|4,300|
 
 # REFERENCES:
 *   [1]
