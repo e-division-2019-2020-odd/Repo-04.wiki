@@ -26,11 +26,12 @@
  ![](https://raymondhandling.com/wp-content/uploads/2015/03/Belt_conveyor.jpg)  
           fig. [3] 
  
-## working :https://youtu.be/aHeUEnUZDA8
-## components required:
+## Working :https://youtu.be/aHeUEnUZDA8
+
+## Components required:
 ### leg support, running belt, conveyor side frames, pulley, rollers, conveyor belt,optional inverter variable speed with on/off switch, conveyor motor.
 
-## advantages:
+## Advantages:
 
 ### * It is one of the cheapest ways to move material long distances.
 ### * The material can be visible on the belt while being conveyed.
@@ -40,25 +41,35 @@
 ### * Weigh belt sections can be added for continuous product weighing.
 ### * Belt conveyors can pivot at one end allowing the discharge to be moved over an arc (radial stacking).
 ### * Belts can have sidewalls added to stop product spillage. [4]
+
 ## 2.FORKLIFTS:
+
 ###  Forklifts are one of the most powerful vehicles for builders. Whether you need to move heavy loads in a warehouse or construction field, forklifts can safely lift objects which  humans cannot.[5]
+
 ![](https://s3-us-west-1.amazonaws.com/acropolis-wp-content-uploads/2018/09/warehouse-forklift.jpg)
 fig[6]
+
 ### WORKING OF FORKLIFTS:https://youtu.be/95kb-PcPYsM
-## components:
- ### cab,carriage,mast,load backrest,forklift,overhead guard,tires,counter weightbattery,stater,dynamo.
-## advantages:
+
+## Components:
+### cab,carriage,mast,load backrest,forklift,overhead guard,tires,counter weightbattery,stater,dynamo.
+
+## Advantages:
+
 ### * The use of forklifts allows companies to easily move goods around. 
 ### * It eliminates the need for manpower and reduces the amount of time required to move goods.
 ### *  Forklifts also allow companies to move things up and down to higher locations than what could be reached by hand.[7]
 
 ## 3.ELECTROMAGNETIC CRANES:
+
  ### Electromagnetic Crane is a kind of lifting machine that uses electromagnetic principles to carry loads such as steels. The main part of the electromagnetic crane is the magnet. Switch on the current, the electromagnet steel items to absorb, transport to the designated place. Cut off the current, the magnetism disappears, and the steel stuff comes down. Electromagnetic crane is very convenient to use, but it must be used with the current. It can be used in waste steel recovery department and steelmaking workshop.[8]
+
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfKnViazRUIdnTbKM-WZtZLIDYltWQDjUAubTaaDnwTZcgDULO)
 fig[9]
 
  ## WORKING:https://youtu.be/-Rh5bsUJYw4
-## advantages:
+
+## Advantages:
 
 ### * An electromagnetic crane is a type of crane with an electromagnetic lift.
 ### *  Electromagnetic cranes are commonly utilized in lifting and moving various scrap metals.
@@ -69,12 +80,16 @@ fig[9]
 ## 4 .ROBOTIC ARMS:
 
    ### A typical robotic arm is made up of seven metal segments, joined by six joints. The computer controls the robot by rotating individual step motors connected to each.industrial robots are automated,programmable and capable of movement 0n three or more axis.they can assist in material handling.[11]
+
 ![](https://cdn.hswstatic.com/gif/robot-car.jpg)
 fig[12]
+
  ## Working of robotic arm :https://youtu.be/nvrV4boPDOg
-## components:
+
+## Components:
 ### Controllers,Arms,End Effector,Drives,Sensors.[13]
-## advantages:
+
+## Advantages:
 ### * They can manipulate objects a small as a iPhone screw and at the same time move entire Tesla Model 3s across production lines.
 ### * They can move in up to 7 DOF (degrees of freedom) which is the same as your hand+arm. And they can reach their backs, you can’t.
 ### * They can lift 100 kg dumb bells 24/7 without resting.
@@ -83,8 +98,10 @@ fig[12]
 
 
 ##  5. INTEGRATED ROBOT SYSTEM FOR CHUCK WORK:
+
 ![](https://www.fanuc.eu/~/media/corporate/products/robots/m10/m10-10m/400x400/m-10ia-10m-indutrial-robot-banner.jpg)
 fig[15]
+
 ### This robot takes a raw workpiece from the rack and brings it to the first chuck after the doors are already opened automatically. When the operations are performed in both chucks, the robot arm removes the finished workpiece from the second chuck and places it on the IRS-CW. This cycle goes on repeating itelf.
 ### The robot is a 6-axis industrial model with an integrated construction. This means that all control cables are built into in the arm to facilitate the movement.It takes about 5 minutes for setting the automatic loading and unloading of a new workpiece.
 ### The robot can be used for a workpiece of maximum weight 50 kg.
@@ -104,6 +121,7 @@ fig[15]
   |
 
 # DIY PROJECTS:
+
 ## 1.Arduino Robot Arm with Smartphone Control:
 ###  When it comes to automated manufacturing, robot arms play big role with so many applications. They are often used for welding, assembling, packing, painting, pick and place tasks and much more. This Arduino project is actually a robotic arm made out of 3D printed parts, servo motors joints and controlled using an Arduino Nano. What’s even cooler we can control the robot arm wirelessly via a smartphone and a custom build Android application.[17]
 ![](https://howtomechatronics.com/wp-content/uploads/2018/09/DIY-Arduino-Robot-Arm-with-Smartphone-Control-600x337.jpg)
@@ -114,7 +132,7 @@ Fig[18]
 ### Here’s the circuit diagram of this project and how everything needs to be connected.
 ![](https://howtomechatronics.com/wp-content/uploads/2019/07/Arduino-Robot-Arm-and-Mecanum-Wheels-Robot-Circuit-Diagram.png)
 fig[19]
-# components required[17]:
+# Components required[17]:
 * ###  Stepper Motor – NEMA 17 
 * ###  DRV8825 Stepper Driver
 * ###  MG996R Servo Motor 
@@ -125,7 +143,7 @@ fig[19]
 
 # mechanism:https://www.youtube.com/watch?v=_B3gWd3A_SI	
 
-## advantages:
+## Advantages:
 ###  * it can shift load from one place to another place easily.
 ###  * we can control it by using mobile application.
 ###  * it requires less space.
