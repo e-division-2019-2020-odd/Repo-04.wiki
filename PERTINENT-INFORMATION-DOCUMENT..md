@@ -170,7 +170,7 @@ fig[19]
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/IMG_20190908_023029.jpg?raw=true)
 [20]
 
-## This is a basic model of a forklift (a type of loading and unloading machine) which can be used to lift light objects.
+## This is a basic model of a forklift (a type of loading and unloading machine) which can be used to lift light objects.The model ca be controlled by user from mobile using xamarin app via bluetooth. 
 ## Working and Mechanism:
 https://www.youtube.com/watch?v=_YNgo8A7p8A&feature=youtu.be
 
