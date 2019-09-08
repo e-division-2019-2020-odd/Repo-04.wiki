@@ -1,7 +1,7 @@
 #  LOADING AND UNLOADING MACHINE 
 
 ## NEED STATEMENT:
-### one of the warehouses in your town likes to go for automation of loading unloading of goods you have to design a machine that detects when a goods vehicles parked and then loads as per requirements.
+### One of the warehouses in your town likes to go for automation of loading unloading of goods you have to design a machine that detects when a goods vehicles parked and then loads as per requirements.
 
 # ABOUT LOADING AND UNLOADING MACHINE:
 
@@ -106,6 +106,7 @@ fig[15]
 ### The robot is a 6-axis industrial model with an integrated construction. This means that all control cables are built into in the arm to facilitate the movement.It takes about 5 minutes for setting the automatic loading and unloading of a new workpiece.
 ### The robot can be used for a workpiece of maximum weight 50 kg.
 
+
 ##  Components:-
 ### * Two grippers- One gripper for the raw product and one gripper for the finished product.
 ### * Recieving Tray[16]
@@ -132,7 +133,8 @@ Fig[18]
 ### Here’s the circuit diagram of this project and how everything needs to be connected.
 ![](https://howtomechatronics.com/wp-content/uploads/2019/07/Arduino-Robot-Arm-and-Mecanum-Wheels-Robot-Circuit-Diagram.png)
 fig[19]
-# Components required[17]:
+
+ ## Components required[17]:
 * ###  Stepper Motor – NEMA 17 
 * ###  DRV8825 Stepper Driver
 * ###  MG996R Servo Motor 
@@ -141,7 +143,7 @@ fig[19]
 * ###  Li-Po battery 
 * ###  Arduino Mega Board.
 
-# mechanism:https://www.youtube.com/watch?v=_B3gWd3A_SI	
+# Mechanism:https://www.youtube.com/watch?v=_B3gWd3A_SI	
 
 ## Advantages:
 ###  * it can shift load from one place to another place easily.
@@ -162,18 +164,19 @@ fig[19]
 |body parts|320|
 |total|4010|
 
+ ## 2.Remote Controlled Arduino Forklift via bluetooth
 
-# 2.Remote Controlled Arduino Forklift via bluetooth
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/IMG_20190908_023029.jpg?raw=true)
-
 [20]
 
 ## This is a basic model of a forklift (a type of loading and unloading machine) which can be used to lift light objects.
 ## Working and Mechanism:
 https://www.youtube.com/watch?v=_YNgo8A7p8A&feature=youtu.be
+
 ## Arduino Circuit System:
 ![](https://github.com/leonvandenbeukel/ForkLift/raw/master/Drawing/Schema.png)
 [21]
+
 ## Components used are:-
 ###  *  Arduino Mega
 ###  *  3x Smart Car Robot Motor
@@ -213,6 +216,42 @@ https://www.youtube.com/watch?v=_YNgo8A7p8A&feature=youtu.be
 | M3 screws and nuts | 150 |
 | Total | 4340 |
 
+## 3.ULTIMATE MAKEBLOCK ROBOT
+![](https://cdn.myonlinestore.eu/93efaaf8-6be1-11e9-a722-44a8421b9960/image/cache/full/e6da5596b35d5ef5ada51623aebf6af1e171ea1d.jpg)
+
+
+### It is also great for learning Arduino and Scratch programming. You can control your robot with your smart device through Bluetooth connection.
+
+### In this kit, you can start with a step-by-step tutorial on building a robotic arm tank or visit 3D Models of 10 robotic projects.[22]
+
+![](http://learn.makeblock.com/cn/wp-content/uploads/2016/01/ultimate_wiring_1.jpg)
+
+ ## Features:
+###    Great for learning robotics, electronics and Arduino programming
+###    Build more than 10 robotic projects
+###    Aluminum extrusion structure
+###    Easy wiring, no soldering required
+###    Bluetooth connection enables you to control the robot with your smartphone or tablet beginners to explore the robotic world or experts to build complex robots.[22]
+ 
+## Working
+https://www.youtube.com/watch?v=KyipjizhbBA
+
+
+## Components:
+### * Chassics
+### * motor
+### * screws and nuts
+### * wheels 
+### * line follower sensor
+### * RJ25 cable
+### * mini wheel
+### * Ultrasonic sensor
+### * brass stud
+### * battery
+### * main control board(comprising of light sensor,IR sensor,buzzer and RGB led)
+### * inbuild bluetooth(choice)
+
+
 
 
 # REFERENCES:
@@ -237,3 +276,4 @@ https://www.youtube.com/watch?v=_YNgo8A7p8A&feature=youtu.be
 *   [19]https://howtomechatronics.com/wp-content/uploads/2019/07/Arduino-Robot-Arm-and-Mecanum-Wheels-Robot-Circuit-Diagram.png
 *   [20]https://www.youtube.com/watch?v=_YNgo8A7p8A&feature=youtu.be
 *   [21]https://github.com/leonvandenbeukel/ForkLift
+*   [22]https://www.makeblock.com/project/ultimate-robot-kit
