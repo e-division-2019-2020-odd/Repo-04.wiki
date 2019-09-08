@@ -273,7 +273,7 @@ https://www.youtube.com/watch?v=KyipjizhbBA
 |Total|4,300|
 
 # REFERENCES:
-*   [1]
+*   [1]https://encyclopedia2.thefreedictionary.com/Loading-unloading+Machine
 *   [2]https://raymondhandling.com/dictionary/belt-conveyor/
 *   [3]https://raymondhandling.com/wp-content/uploads/2015/03/Belt_conveyor.jpg
 *   [4]http://www.thomasandmuller.com/products/belt-conveyors/
