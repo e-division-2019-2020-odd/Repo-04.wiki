@@ -168,34 +168,34 @@ fig[19]
 
 [20]
 
-This is a basic model of a forklift (a type of loading and unloading machine) which can be used to lift light objects.
+## This is a basic model of a forklift (a type of loading and unloading machine) which can be used to lift light objects.
 ## Working and Mechanism:
 https://www.youtube.com/watch?v=_YNgo8A7p8A&feature=youtu.be
 ## Arduino Circuit System:
 ![](https://github.com/leonvandenbeukel/ForkLift/raw/master/Drawing/Schema.png)
 [21]
 ## Components used are:-
-1. Arduino Mega
-1. 3x Smart Car Robot Motor
-1. 4x Smart Car Robot Wheel
-1. 2x Small Servo SG90
-1. 2x Small H-Bridge L298N
-1. Bluetooth module: HC-05
-1. 3x 11x4 mm Bearing
-1. 7.4V LiPo Battery
-1. 15x15mm Square aluminium tube (2x20cm, 2x14cm)
-1. 10mm Round aluminium tube (2x20cm)
-1. GT2 Belt approx. 40cm
-1. Plywood 4mm
-1. M3 screws and nuts
+###  *  Arduino Mega
+###  *  3x Smart Car Robot Motor
+###  *  4x Smart Car Robot Wheel
+###  *  2x Small Servo SG90
+###  *  2x Small H-Bridge L298N
+###  *  Bluetooth module: HC-05
+###  *  3x 11x4 mm Bearing
+###  *  7.4V LiPo Battery
+###  *  15x15mm Square aluminium tube (2x20cm, 2x14cm)
+###  *  10mm Round aluminium tube (2x20cm)
+###  *  GT2 Belt approx. 40cm
+###  *  Plywood 4mm
+###  *  M3 screws and nuts
 
 [21]
 
 ## Advantages:
-1. It is portable.
-1. It can controlled through mobile without using wires.
+### *  It is portable.
+### *  It can controlled through mobile without using wires.
 
-Cost Estimation:
+# Cost Estimation:
 
 | Parts | Cost in rupees |
 | ----- | ---- |
