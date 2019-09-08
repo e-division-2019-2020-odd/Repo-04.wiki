@@ -272,6 +272,51 @@ https://www.youtube.com/watch?v=KyipjizhbBA
 |inbuild bluetooth|300|
 |Total|4,300|
 
+## 4. Hydraulic Powered Robotic Arm
+
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/4.PNG?raw=true)
+
+[24]
+
+This is a robotic arm which is powered by a hydraulic system.Due to hydraulic system we can see that a single cup of water can lift a bottle and builds an incredible robotic arm that is controlled by special levers and moves without the use electricity.
+
+## Design of Body Parts:-
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/2.PNG?raw=true)
+
+[25]
+
+## Working and Mechanism:
+https://www.youtube.com/watch?v=Do0a46PudbE
+
+## Materials Used:-
+* ### Various ice cream sticks or palette sticks, low tongues
+* ### 8 syringes of 10 ml
+* ### skewer stick
+* ### flexible hose 3mm ID x 5mm OD
+* ### wire
+* ### Plastic Flanges
+* ### silicone
+* ### Instant glue
+
+[24]
+
+## Advantages:
+* ### It can be built with very low budget.
+* ### No electricity or electronic parts are required.
+
+## Cost Estimation:
+| Parts | Cost in rupees |
+| ----- | ---- |
+| Strong cardboard sheets | 200 |
+| Various ice cream sticks or palette sticks, low tongues | 50 |
+| 8 syringes of 10 ml | 200 |
+| skewer stick | 50  |
+| wire | 100 |
+| Plastic Flanges | 100 |
+| silicone | 100 |
+| Instant glue | 50 |
+| Total cost | 850 |
+
 # REFERENCES:
 *   [1]https://encyclopedia2.thefreedictionary.com/Loading-unloading+Machine
 *   [2]https://raymondhandling.com/dictionary/belt-conveyor/
@@ -296,3 +341,5 @@ https://www.youtube.com/watch?v=KyipjizhbBA
 *   [21]https://github.com/leonvandenbeukel/ForkLift
 *   [22]https://www.makeblock.com/project/ultimate-robot-kit
 *   [23]https://www.studica.com/blog/makeblock-ultimate-2-robotics
+*   [24]https://www.youtube.com/watch?v=Do0a46PudbE
+*   [25]https://www.youtube.com/redirect?event=video_description&v=Do0a46PudbE&redir_token=8iTN89K5nGgXdqM88sUHOrbqay98MTU2ODAyMDI3NUAxNTY3OTMzODc1&q=http%3A%2F%2Fbit.ly%2F2Y6qxCI
