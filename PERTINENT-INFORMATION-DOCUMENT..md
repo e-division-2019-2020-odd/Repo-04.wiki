@@ -27,7 +27,8 @@
  ![](https://raymondhandling.com/wp-content/uploads/2015/03/Belt_conveyor.jpg)  
           fig. [3] 
  
-## Working :###  A conveyor belt works by using two motorized pulleys that loop over a long stretch of thick, durable material. When motors in the pulleys operate at the same speed and spin in the same direction, the belt moves between the two.
+## Working :
+###  A conveyor belt works by using two motorized pulleys that loop over a long stretch of thick, durable material. When motors in the pulleys operate at the same speed and spin in the same direction, the belt moves between the two.
 
 ### If objects are particularly heavy or bulky — or if the conveyor belt is carrying them for a long distance or duration — rollers may be placed on the sides of the conveyor belt for support. Rollers keep objects in place and keep the belt from sagging.
 https://youtu.be/aHeUEnUZDA8
