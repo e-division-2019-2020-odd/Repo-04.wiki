@@ -27,7 +27,10 @@
  ![](https://raymondhandling.com/wp-content/uploads/2015/03/Belt_conveyor.jpg)  
           fig. [3] 
  
-## Working :https://youtu.be/aHeUEnUZDA8
+## Working :###  A conveyor belt works by using two motorized pulleys that loop over a long stretch of thick, durable material. When motors in the pulleys operate at the same speed and spin in the same direction, the belt moves between the two.
+
+### If objects are particularly heavy or bulky — or if the conveyor belt is carrying them for a long distance or duration — rollers may be placed on the sides of the conveyor belt for support. Rollers keep objects in place and keep the belt from sagging.
+https://youtu.be/aHeUEnUZDA8
 
 ## Components required:
 ### leg support, running belt, conveyor side frames, pulley, rollers, conveyor belt,optional inverter variable speed with on/off switch, conveyor motor.
@@ -51,9 +54,6 @@
 fig[6]
 
 ### WORKING OF FORKLIFTS:https://youtu.be/95kb-PcPYsM
-### Forklift is a small industrial vehicle, having a power operated forked platform attached at the front that can be raised and lowered for insertion under a cargo to lift or move it. Forklifts serve the needs of various industries including warehouses and other large storage facilities.
-
-### Forklifts are powered by electric battery or combustion engines. Some Forklifts allow the operators to sit while driving and operating the machine while others require the operator to stand. It is being extensively used throughout the industry for transporting materials and goods.
 
 ## Components:
 ### cab,carriage,mast,load backrest,forklift,overhead guard,tires,counter weightbattery,stater,dynamo.
