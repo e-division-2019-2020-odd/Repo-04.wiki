@@ -55,6 +55,9 @@ https://youtu.be/aHeUEnUZDA8
 fig[6]
 
 ### WORKING OF FORKLIFTS:https://youtu.be/95kb-PcPYsM
+### Forklift is a small industrial vehicle, having a power operated forked platform attached at the front that can be raised and lowered for insertion under a cargo to lift or move it. Forklifts serve the needs of various industries including warehouses and other large storage facilities.
+
+### Forklifts are powered by electric battery or combustion engines. Some Forklifts allow the operators to sit while driving and operating the machine while others require the operator to stand. It is being extensively used throughout the industry for transporting materials and goods.
 
 ## Components:
 ### cab,carriage,mast,load backrest,forklift,overhead guard,tires,counter weightbattery,stater,dynamo.
