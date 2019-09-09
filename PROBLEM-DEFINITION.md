@@ -1,23 +1,22 @@
 ##   **ENGINEERS**: ABHISHEK KULKARNI,KARTHIK NAIK,B.GANESH,VAISHNAVI HULMANI.
 ##    **USERS**: INDUSTRIES,GOODS ENTERPRISES AND FACTORIES(manufacturing sectors)
 
-| S.L.NO|QUESTIONS|ANSWERS|OBJECTIVE/CONSTRAINTS/FUNCTIONS|SUMMARY
-|--|--|--|--|--|
-| 1.| May i know what is your need or requirements ?|i need a machine which would help me to lift,load and unload goods by itself so that it would reduce my work.|Objective|
-| 2.| What kind of goods should the machine load and unload?| light weighted goods |Objective|
-| 3.| How much weight lifting capacity should the machine have?|i want the machine to lift  weight not more than 500g.| Constraint|
-| 4.|What is your budget constraint for the machine?| my budget is around 5000-6000 INR.| Constraint|
-| 5.| What should be the mode of instruction?| i want to control through remote|Objective|*  |
-| 6.|Within what time do you want me to deliver the machine?| i need it within 2 months.|Constraint|
-| 7.| what kind of loading and unloading machine u prefer?| i prefer to have a fully automatic loading and unloading machine.|Objective|
-| 8.|According to u,what should be the size of the machine?|i would like to have a machine of 2ft length,1ft breadth and 3ft height.|Constraint|
-| 9.|Do you want the machine to have speed adjustments?|yes,i would like to have speed adjustments since it would help me control the machine in a better way.|Function|
-| 10.|Would you like to have a extra storage space in the machine?|Yes,i would like to have a extra storage space in order to store any necessary things required in case of emergency.|Function|
-| 11.|How should the machine perform loading and unloading according to u?| i need my work done in short time so once the instruction given it should automatically perform all the functions and stop once unloading is completely is done.|Objective|
-| 12.|Would like to have a weight limit indicator?|Of course it would make my work easier so that i will not have to weigh it before i instruct the machine to load and unload.|Function|
-| 13.|How many goods,boxes,or gunny bags do you want the machine to lift at once?|At once the machine should lift 1-2 boxes or gunny bags.|Function|
-| 14.|Would you like to have a alarm system to indicate once the work is done?|yes,i would like to have alarm system since its good if i get a indication so that i instruct the machine for next work. |Function|
-| 15.|Do you want the machine to perform any other functions other than these?|yes,it would the best use of machine if few brushes and soft sponges are attached near the moving base so that the floor also gets cleaned along with loading and unloading work which would reduce my another work.On the whole a multitasking machine with good motile strength and flawlessness is required.|Function|
+| S.L.NO|QUESTIONS|ANSWERS|OBJECTIVE/CONSTRAINTS/FUNCTIONS|  SUMMARY  |
+|--|--|--|--|------|
+| 1.| May i know what is your need or requirements ?|i need a machine which would help me to lift,load and unload goods by itself so that it would reduce my work.|Objective|Load and unload goods|
+| 2.| What kind of goods should the machine load and unload?| i want the machine to liftlight weighted goods |Objective|light weighted goods|
+| 3.| How much weight lifting capacity should the machine have?|i want the machine to lift  weight not more than 500g.| Constraint|less than or equal to 500g|
+| 4.|What is your budget constraint for the machine?| my budget is around 5000-6000 INR.| Constraint|5000-6000 INR|
+| 5.| What should be the mode of instruction?| i want to control through remote|Objective|Remote control|
+| 6.|Within what time do you want me to deliver the machine?| i need it within 2 months.|Constraint|2 months|
+| 7.|According to u,what should be the size of the machine?|i would like to have a machine of 2 feet length,1 feet breadth and 3 feet height.|Constraint|(2x1x3)feet|
+| 8.|Do you want the machine to have speed adjustments?|yes,i would like to have speed adjustments since it would help me control the machine in a better way.|Function|Yes|
+| 9.|Would you like to have a extra storage space in the machine?|Yes,i would like to have a extra storage space in order to store any necessary things required in case of emergency.|Function|Yes|
+| 10.|How should the machine perform loading and unloading according to u?| i need my work done in short time so once the instruction given it should automatically perform all the functions and stop once unloading is completely is done.|Objective|fast and automatic|
+| 11.|Would like to have a weight limit indicator?|Of course it would like to have pressure sensors to indicate weight before i instruct the machine to load and unload.|Function|Yes with pressure sensors|
+| 12.|How many goods,boxes,or do you want the machine to lift at once?|At once the machine should lift 1-2 boxes or packets of bags.|Function| 1-2 boxes |
+| 13.|How do you want the machine to indicate once the work is done?|i would like to have alarm and light indication since its good if i get a indication so that i instruct the machine for next work. |Objective|alarm and light|
+| 14.|Do you want the machine to perform any other functions other than these?|yes,it would the best use of machine if few brushes and soft sponges are attached near the moving base so that the floor also gets cleaned along with loading and unloading work which would reduce my another work.On the whole a multitasking machine with good motile strength and flawlessness is required.|Function|sponges and brushes attached at the bottom for floor cleaning|
 
 # FRAMING OBJECTIVES:
 
