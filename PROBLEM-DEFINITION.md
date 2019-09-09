@@ -4,7 +4,7 @@
 | S.L.NO|QUESTIONS|ANSWERS|OBJECTIVE/CONSTRAINTS/FUNCTIONS|
 |--|--|--|--|
 | 1.| May i know what is your need or requirements ?|i need a machine which would help me to lift,load and unload goods by itself so that it would reduce my work.|Objective|
-| 2.| What kind of goods should the machine load and unload?| the goods packed in boxes,gunny bags,huge rolls,etc.|Objective|
+| 2.| What kind of goods should the machine load and unload?| the goods packed in boxes,gunny bags etc.|Objective|
 | 3.| How much weight lifting capacity should the machine have?|i want the machine that would lift  about 5-6 kg at a time.| Constraint|
 | 4.|What is ur budget constraint for the machine?| my budget is around 5000-6000 INR.| Constraint|
 | 5.| What should be the mode of instruction?| i need buttons and control rods as mode of instruction.|Function|*  |
