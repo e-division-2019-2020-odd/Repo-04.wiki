@@ -1,16 +1,16 @@
 ##   **ENGINEERS**: ABHISHEK KULKARNI,KARTHIK NAIK,B.GANESH,VAISHNAVI HULMANI.
 ##    **USERS**: INDUSTRIES,GOODS ENTERPRISES AND FACTORIES(manufacturing sectors)
 
-| S.L.NO|QUESTIONS|ANSWERS|OBJECTIVE/CONSTRAINTS/FUNCTIONS|
-|--|--|--|--|
+| S.L.NO|QUESTIONS|ANSWERS|OBJECTIVE/CONSTRAINTS/FUNCTIONS|SUMMARY
+|--|--|--|--|--|
 | 1.| May i know what is your need or requirements ?|i need a machine which would help me to lift,load and unload goods by itself so that it would reduce my work.|Objective|
-| 2.| What kind of goods should the machine load and unload?| the goods packed in boxes,gunny bags etc.|Objective|
-| 3.| How much weight lifting capacity should the machine have?|i want the machine that would lift  about 1-2 kg at a time.| Constraint|
+| 2.| What kind of goods should the machine load and unload?| light weighted goods |Objective|
+| 3.| How much weight lifting capacity should the machine have?|i want the machine to lift  weight not more than 500g.| Constraint|
 | 4.|What is your budget constraint for the machine?| my budget is around 5000-6000 INR.| Constraint|
-| 5.| What should be the mode of instruction?| i need buttons and control rods as mode of instruction.|Function|*  |
-| 6.|Within what time do you want me to deliver the machine?| i need it within 3-4 weeks.|Constraint|
-| 7.| what kind of loading and unloading machine u prefer?| i prefer to have a semi-automatic loading and unloading machine.|Objective|
-| 8.|According to u,what should be the size of the machine?|i would like to have a machine of 50 cm in length,30 cm breadth and 30 cm in height.|Constraint|
+| 5.| What should be the mode of instruction?| i want to control through remote|Objective|*  |
+| 6.|Within what time do you want me to deliver the machine?| i need it within 2 months.|Constraint|
+| 7.| what kind of loading and unloading machine u prefer?| i prefer to have a fully automatic loading and unloading machine.|Objective|
+| 8.|According to u,what should be the size of the machine?|i would like to have a machine of 2ft length,1ft breadth and 3ft height.|Constraint|
 | 9.|Do you want the machine to have speed adjustments?|yes,i would like to have speed adjustments since it would help me control the machine in a better way.|Function|
 | 10.|Would you like to have a extra storage space in the machine?|Yes,i would like to have a extra storage space in order to store any necessary things required in case of emergency.|Function|
 | 11.|How should the machine perform loading and unloading according to u?| i need my work done in short time so once the instruction given it should automatically perform all the functions and stop once unloading is completely is done.|Objective|
