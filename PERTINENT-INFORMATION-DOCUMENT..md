@@ -195,7 +195,7 @@ https://www.youtube.com/watch?v=_YNgo8A7p8A&feature=youtu.be
 
 ## Advantages:
 ### *  It is portable.
-### *  It can controlled through mobile without using wires.
+### *  It can controlled through mobile via bluetooth without using wires.
 
 ##  Cost Estimation:
 | Parts | Cost in rupees |
