@@ -104,7 +104,7 @@ https://youtu.be/nvrV4boPDOg
 ## Advantages:
 ### * They can manipulate objects a small as a iPhone screw and at the same time move entire Tesla Model 3s across production lines.
 ### * They can move in up to 7 DOF (degrees of freedom) which is the same as your hand+arm. And they can reach their backs, you can’t.
-### * They can lift 100 kg dumb bells 24/7 without resting.
+### * They can do their lifting work without resting.
 ### * They work on electricity, supplied from portable batteries to generators.[14]
 
 
