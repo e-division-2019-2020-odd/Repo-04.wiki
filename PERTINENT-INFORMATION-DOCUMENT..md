@@ -16,8 +16,7 @@
 ### *  Robotic arms
 ### *  conveyor belts
 ### * forklifts
-### *  hydraulic lifts 
-### *  integrated robot for chuck work
+### *  hydraulic lifts
 ### *   electromagnetic cranes
 
  ##  1. CONVEYOR BELTS:
@@ -111,21 +110,7 @@ https://youtu.be/nvrV4boPDOg
 ### * They work on electricity, supplied from portable batteries to generators.[14]
 
 
-##  5. INTEGRATED ROBOT SYSTEM FOR CHUCK WORK:
-
-![](https://www.fanuc.eu/~/media/corporate/products/robots/m10/m10-10m/400x400/m-10ia-10m-indutrial-robot-banner.jpg)
-fig[15]
-
-### This robot takes a raw workpiece from the rack and brings it to the first chuck after the doors are already opened automatically. When the operations are performed in both chucks, the robot arm removes the finished workpiece from the second chuck and places it on the IRS-CW. This cycle goes on repeating itelf.
-### The robot is a 6-axis industrial model with an integrated construction. This means that all control cables are built into in the arm to facilitate the movement.It takes about 5 minutes for setting the automatic loading and unloading of a new workpiece.
-### The robot can be used for a workpiece of maximum weight 50 kg.
-
-
-##  Components:-
-### * Two grippers- One gripper for the raw product and one gripper for the finished product.
-### * Recieving Tray[16]
-
-# COMPONENTS AND SUB COMPONENETS USED:
+## COMPONENTS USED:
 
                                       Tab 1
  |SL NO       |MECHANICAL/ELECTRICAL COMPONENTS     |WORKING PRINCIPLE     |LINKS         |
