@@ -6,6 +6,9 @@
 |3|Kartik naik|01FE19BME132|ME|
 |4|Ganesh B|01FE19BAR007|AR|
 
+# LOADING AND UNLOADING:
+
+## An intermittent-operation or continuous-operation conveying machine used to perform loading-unloading, conveying, and stacking operations with bulk and unit goods. The machines frequently include independent elevaters or conveying machines or units.Loading-unloading machines may be stationary, mobile, or self-propelled with wheels or crawlers, depending on the operations performed. They may be driven by internal-combustion engines or electric motors, whose power is transmitted to the working and drive elements through mechanical or hydraulic transmissions.
 
 
 
