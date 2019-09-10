@@ -3,7 +3,7 @@
 |--|--|--|--|
 |1|Abhishek kulkarni|01FE19BME139|ME|
 |2|Vaishnavi hulimani|01FE19BBT016|BT|
-|3|Kartik naik|01FE19BME132|ME|
+|3|Karthik naik|01FE19BME132|ME|
 |4|Ganesh B|01FE19BAR007|AR|
 
 # NEED STATEMENT:
