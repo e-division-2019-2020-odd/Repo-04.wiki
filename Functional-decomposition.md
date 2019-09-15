@@ -23,10 +23,10 @@
 # Morphological chart:
 |function|mean1|mean2|mean3|mean4|
 |--|--|--|--|--|
-|1.  |  |  |  |  |
-|2.  |  |  |  |  |
-|3.  |  |  |  |  |
-|4.  |  |  |  |  |
+|1.Lifting  |u-shapped gipper|forklifts|electromagnetic cranes|robotic arm|
+|2.mode of instructions|remote control|control rods(like potentiometer)|buttons|via aurdino|
+|3.sensing|ultrasonic sensor|IR sensor|passive infrared sensor|pressure sensor|
+|4.Medium of mobility|wheels|tangent arms|catepillar wheels|rollers|
 
 
 
