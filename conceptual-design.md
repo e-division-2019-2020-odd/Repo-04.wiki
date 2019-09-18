@@ -39,6 +39,8 @@
 |3.sensing|ultrasonic sensor|IR sensor|passive infrared sensor|pressure sensor|
 |4.Medium of mobility|wheels|tangent arms|catepillar wheels|rollers|
 
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/IMG-20190918-WA0048.jpg)
+
 
 
 
