@@ -26,7 +26,7 @@
 
 # Function tree:
        
-![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/1234%20(3).PNG)
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/tree%20(2).PNG)
 
 # Glass box representation:
 
