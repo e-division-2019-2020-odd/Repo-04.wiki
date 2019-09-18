@@ -1,5 +1,7 @@
 # Conceptual Design
 
+# problem defination:
+
  |SL No.| Inputs | Outputs |
  |-----|--------|---------|
  |1. |Electrical Energy|Mechanical Energy|
