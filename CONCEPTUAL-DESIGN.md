@@ -68,7 +68,7 @@
 |function|mean1|mean2|mean3|mean4|
 |--|--|--|--|--|
 |1.Lifting |u-shapped gipper ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/1.jpg)|forklifts![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/3.png)|electromagnetic cranes![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/3.jpg)|robotic arm![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/2.jpg)|
-|2.mode of instructions|remote control![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/5.jpg)|control rods(like potentiometer)|buttons|via aurdino|
+|2.mode of instructions|remote control![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/5.jpg)|control rods(like potentiometer)![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/6.jpg)|buttons|via aurdino|
 |3.sensing|ultrasonic sensor|IR sensor|passive infrared sensor|pressure sensor|
 |4.Medium of mobility|wheels|tangent arms|catepillar wheels|rollers|
 
