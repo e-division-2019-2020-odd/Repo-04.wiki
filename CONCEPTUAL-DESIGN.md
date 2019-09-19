@@ -1,8 +1,9 @@
 # Conceptual Design
 
-# problem defination:
+# Problem Definition:
 ### To design a loading and unloading machine which loads and unloads light weighted materials.The machine should be flawless,strong,durable,movable,quick enough and should have good strength and capacity.Mainly it should be semi-automatic and power efficient.The machine to be delivered within 1 month.Accordingly,the machine should be able load and unload about 500-600 grams of weight. The budget constraint is about 5000-6000 INR and the size of the machine should be about 2 ft in length,1 ft in breadth and 3 ft in height.The machine should be controlled by remote this will be my mode of instructions and it should also have speed adjustments.It should lift about 1-2 materials at a time and should have extra space to store necessary things.The machine should also comprises of weight limit indicator and should provide acknowledgement once the work is done .As some additional feature the machine should comprise of few brushes and soft sponges at the base of the machine to clean the floor.
-#  inputs and outputs:
+
+#  Inputs and Outputs:
 
  |SL No.| Inputs | Outputs |
  |------|--------|---------|
@@ -10,16 +11,16 @@
  |2.|Materials,items to be loaded|materials to be unloaded|
  |3.|Display speed adjustments|Acknowledgement|
 
-# black box model:
+# Black box model:
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/bb.png?raw=true)
 
 #  list of Functions :
 ###  1.Input of electrical energy
-###  2.Recieving the starting commands given through remote 
+###  2.Receiving the starting commands given through remote 
 ###  3.Identify and process the commands given. 
 ###  4.Display the speed adjustments
-###  5.Process the above comanda 
+###  5.Process the above commands
 ###  6.load the items or materials required(output-meachanical energy) 
 ###  7.unload the items or materials required(output- mechanical energy) 
 ###  8.Acknowledgement
@@ -27,6 +28,36 @@
 # Function tree:
        
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/tree%20(2).PNG)
+
+MAIN FUNCTIONS: 
+
+ 1)Receiving and Processing commands
+ 2)Loading the materials
+ 3)Unloading the materials
+
+| |Receiving and Processing commands| |
+|-|---------------------------------|-|
+|Sl.no.|User action|System behaviour||
+|1.|ON the machine via remote control||
+|2.||Receiving and Processing commands|
+|3.||Machine turn ON's|
+|4.|Choose speed required||
+|5.||Process & receive the commands|
+|  |Loading the materials||
+|6.|Start loading materials & items|  |	
+|7.|  |Check the weight of material & items|
+|8.|  |If appropriate machines starts loading|  |
+|9.|  |If not, rejects with red light indication|
+|10.|User changes load|  |	
+|  |Unloading||
+|Slno.|User action|System behaviour|
+|11.|Give command via remote|  |	
+|12.|  |Receives & processes the choice|
+|13.|User takes the load to the destination & gives command to unload & turn off via remote|  |	|
+|14.|  |Machine receives & processes the command| 
+|15.|   |Machine unloads the load at required place|  
+|16.|   |Machine turns off|
+
 
 # Glass box representation:
 
