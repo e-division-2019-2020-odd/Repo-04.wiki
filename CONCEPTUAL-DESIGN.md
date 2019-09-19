@@ -62,6 +62,7 @@
 
 
 # Glass box representation:
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/gb%204.jpg?raw=true)
 
 
 # Morphological chart:
