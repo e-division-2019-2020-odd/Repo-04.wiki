@@ -15,15 +15,18 @@
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/bb.png?raw=true)
 
-#  list of Functions :
+#  List of Functions :
 ###  1.Input of electrical energy
-###  2.Receiving the starting commands given through remote 
-###  3.Identify and process the commands given. 
-###  4.Display the speed adjustments
-###  5.Process the above commands
-###  6.load the items or materials required(output-meachanical energy) 
-###  7.unload the items or materials required(output- mechanical energy) 
-###  8.Acknowledgement
+###  2.Controlling the machine via remote.
+###  3.Receives and process the commands given. 
+###  4.The machine starts moving. 
+###  5.Instructions are given to lift the load.
+###  6.Commands are processed by the machine.
+###  7.Machine loads the items or materials required(output-mechanical energy)  
+###  8.Commands are given to unload the material.
+###  9.Machine processes the command given.  
+###  10.Machine unloads the items or materials required(output- mechanical energy)
+###  11.Acknowledgement
 
 ##  Function tree:
        
@@ -31,7 +34,7 @@
 
 ## MAIN FUNCTIONS: 
 
- 1.Receiving and Processing commands.
+ 1.Receiving and processes the commands.
 
  2.Loading the materials.
 
@@ -39,26 +42,23 @@
 
 | |Receiving and Processing commands| |
 |-|---------------------------------|-|
-|Sl.no.|User action|System behaviour||
-|1.|ON the machine via remote control||
-|2.||Receiving and Processing commands|
-|3.||Machine turn ON's|
-|4.|Choose speed required||
-|5.||Process & receive the commands|
+|Sl.no.|User action|System behavior||
+|1.|Give input (electric energy)i.e; on the switch||
+|2.||Machine turn ON's|
+|3.|Commands are given to load the materials ||
 |  |Loading the materials||
-|6.|Start loading materials & items|  |	
-|7.|  |Check the weight of material & items|
-|8.|  |If appropriate machines starts loading|  |
-|9.|  |If not, rejects with red light indication|
-|10.|User changes load|  |	
+|4.|Start loading materials & items|  |	
+|5.|  |Check the weight of material & items|
+|6.|  |If appropriate machines starts loading|  |
+|7.|  |If not, rejects with red light indication|
+|8.|User changes load|  |	
 |  |Unloading||
-|Slno.|User action|System behaviour|
-|11.|Give command via remote|  |	
-|12.|  |Receives & processes the choice|
-|13.|User takes the load to the destination & gives command to unload & turn off via remote|  |	|
-|14.|  |Machine receives & processes the command| 
-|15.|   |Machine unloads the load at required place|  
-|16.|   |Machine turns off|
+|9.|Give command via remote|  |	
+|10.|  |Receives & processes the choice|
+|11.|User takes the load to the destination & gives command to unload & turn off via remote|  |	|
+|12.|  |Machine receives & processes the command| 
+|13.|   |Machine unloads the load at required place|  
+|14.|   |Machine turns off|
 
 
 # Glass box representation:
