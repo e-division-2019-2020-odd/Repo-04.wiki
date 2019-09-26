@@ -40,7 +40,7 @@
 
  3.Unloading the materials.
 
-| |Receiving and Processing commands| |
+| |**Receiving and Processing commands**| |
 |-|---------------------------------|-|
 |Sl.no.|User action|System behavior||
 |1.|Give input (electric energy)i.e; on the switch||
@@ -49,13 +49,13 @@
 |4.||Above command is received and processed|
 |5.||Machine starts moving|
 |6..|Commands are given to load the materials ||
-|  |Loading the materials||
+|  |**Loading the materials**||
 |7.|Start loading materials & items|  |	
 |8.|  |Check the weight of material & items|
 |9.|  |If appropriate machines starts loading|  |
 |10.|  |If not, rejects with red light indication|
 |11.|User changes load|  |	
-|  |Unloading||
+|  |**Unloading the materials**||
 |12.|Give command via remote|  |	
 |13.|  |Receives & processes the choice|
 |14.|User takes the load to the destination & gives command to unload & turn off via remote|  |	|
