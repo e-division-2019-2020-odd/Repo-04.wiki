@@ -45,20 +45,23 @@
 |Sl.no.|User action|System behavior||
 |1.|Give input (electric energy)i.e; on the switch||
 |2.||Machine turn ON's|
-|3.|Commands are given to load the materials ||
+|3.|Commands are given to move ahead||
+|4.||Above command is received and processed|
+|5.||Machine starts moving|
+|6..|Commands are given to load the materials ||
 |  |Loading the materials||
-|4.|Start loading materials & items|  |	
-|5.|  |Check the weight of material & items|
-|6.|  |If appropriate machines starts loading|  |
-|7.|  |If not, rejects with red light indication|
-|8.|User changes load|  |	
+|7.|Start loading materials & items|  |	
+|8.|  |Check the weight of material & items|
+|9.|  |If appropriate machines starts loading|  |
+|10.|  |If not, rejects with red light indication|
+|11.|User changes load|  |	
 |  |Unloading||
-|9.|Give command via remote|  |	
-|10.|  |Receives & processes the choice|
-|11.|User takes the load to the destination & gives command to unload & turn off via remote|  |	|
-|12.|  |Machine receives & processes the command| 
-|13.|   |Machine unloads the load at required place|  
-|14.|   |Machine turns off|
+|12.|Give command via remote|  |	
+|13.|  |Receives & processes the choice|
+|14.|User takes the load to the destination & gives command to unload & turn off via remote|  |	|
+|15.|  |Machine receives & processes the command| 
+|16.|   |Machine unloads the load at required place|  
+|17.|   |Machine turns off|
 
 
 # Glass box representation:
