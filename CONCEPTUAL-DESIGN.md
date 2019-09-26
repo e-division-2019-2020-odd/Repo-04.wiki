@@ -1,9 +1,9 @@
 # Conceptual Design
 
-# Problem Definition:
+## Problem Definition:
 ### To design a loading and unloading machine which loads and unloads light weighted materials.The machine should be flawless,strong,durable,movable,quick enough and should have good strength and capacity.Mainly it should be semi-automatic and power efficient.The machine to be delivered within 1 month.Accordingly,the machine should be able load and unload about 500-600 grams of weight. The budget constraint is about 5000-6000 INR and the size of the machine should be about 2 ft in length,1 ft in breadth and 3 ft in height.The machine should be controlled by remote this will be my mode of instructions and it should also have speed adjustments.It should lift about 1-2 materials at a time and should have extra space to store necessary things.The machine should also comprises of weight limit indicator and should provide acknowledgement once the work is done .As some additional feature the machine should comprise of few brushes and soft sponges at the base of the machine to clean the floor.
 
-#  Inputs and Outputs:
+##  Inputs and Outputs:
 
  |SL No.| Inputs | Outputs |
  |------|--------|---------|
@@ -11,22 +11,23 @@
  |2.|Materials,items to be loaded|materials to be unloaded|
  |3.|Display speed adjustments|Acknowledgement|
 
-# Black box model:
+##  Black box model:
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/bb.png?raw=true)
 
-###  List of Functions 
- 1.Input of electrical energy
- 2.Controlling the machine via remote.
- 3.Receives and process the commands given. 
- 4.The machine starts moving. 
- 5.Instructions are given to lift the load.
- 6.Commands are processed by the machine.
- 7.Machine loads the items or materials required(output-mechanical energy)    
- 8.Commands are given to unload the material.  
- 9.Machine processes the command given.  
- 10.Machine unloads the items or materials required(output- mechanical energy)
- 11.Acknowledgement
+## List of Functions.
+
+### 1.Input of electrical energy
+###  2.Controlling the machine via remote.
+###  3.Receives and process the commands given. 
+###  4.The machine starts moving. 
+###  5.Instructions are given to lift the load.
+###  6.Commands are processed by the machine.
+###  7.Machine loads the items or materials required(output-mechanical energy)    
+###  8.Commands are given to unload the material.  
+###  9.Machine processes the command given.  
+###  10.Machine unloads the items or materials required(output- mechanical energy)
+###  11.Acknowledgement
 
 ##  Function tree:
        
@@ -40,7 +41,7 @@
 
 ###  3.Unloading the materials.
 
-| |**Receiving and Processing commands**| |
+||**Receiving and Processing commands**||
 |-|---------------------------------|-|
 |S.no.|User action|System behavior||
 |1.|Give input (electric energy)i.e; on the switch||
@@ -49,27 +50,27 @@
 |4.||Above command is received and processed|
 |5.||Machine starts moving|
 |6..|Commands are given to load the materials ||
-|  |    **Loading the materials**   ||
+|  |**Loading the materials**||
 |7.|Start loading materials & items|  |	
 |8.|  |Check the weight of material & items|
 |9.|  |If appropriate machines starts loading|  |
 |10.|  |If not, rejects with red light indication|
 |11.|User changes load|  |	
-|  |   **Unloading the materials**  ||
+|  |**Unloading the materials**||
 |12.|Give command via remote|  |	
 |13.|  |Receives & processes the choice|
 |14.|User takes the load to the destination & gives command to unload & turn off via remote|  |	|
-|15.|  |Machine receives & processes the command| 
-|16.|   |Machine unloads the load at required place|  
-|17.|   |Machine turns off|
+|15.||Machine receives & processes the command| 
+|16.||Machine unloads the load at required place|  
+|17.||Machine turns off|
 
 
-# Glass box representation:
+##  Glass box representation:
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/gb%204.jpg?raw=true)
 
 
-# Morphological chart:
-|function|mean1|mean2|mean3|mean4|
+##  Morphological chart:
+|Function|Mean1|Mean2|Mean3|Mean4|
 |--|--|--|--|--|
 |1.Lifting |u-shapped gipper ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/1.jpg)|forklifts![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/3.png)|electromagnetic cranes![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/3.jpg)|robotic arm![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/2.jpg)|
 |2.mode of instructions|remote control![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/5.jpg)|control rods(like potentiometer)![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/6.jpg)|buttons![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/7%20-%20Copy.jpg)|via aurdino![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/8.jpg)|
