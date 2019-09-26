@@ -15,18 +15,18 @@
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/bb.png?raw=true)
 
-###  List of Functions :
-  1.Input of electrical energy
-  2.Controlling the machine via remote.
-  3.Receives and process the commands given. 
-  4.The machine starts moving. 
-  5.Instructions are given to lift the load.
-  6.Commands are processed by the machine.
-  7.Machine loads the items or materials required(output-mechanical energy)  
-  8.Commands are given to unload the material.
-  9.Machine processes the command given.  
-  10.Machine unloads the items or materials required(output- mechanical energy)
-  11.Acknowledgement
+###  List of Functions 
+ 1.Input of electrical energy
+ 2.Controlling the machine via remote.
+ 3.Receives and process the commands given. 
+ 4.The machine starts moving. 
+ 5.Instructions are given to lift the load.
+ 6.Commands are processed by the machine.
+ 7.Machine loads the items or materials required(output-mechanical energy)    
+ 8.Commands are given to unload the material.  
+ 9.Machine processes the command given.  
+ 10.Machine unloads the items or materials required(output- mechanical energy)
+ 11.Acknowledgement
 
 ##  Function tree:
        
