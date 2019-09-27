@@ -39,7 +39,9 @@
 
 ###  2.Loading the materials.
 
-###  3.Unloading the materials.
+###  3.Unloading the materials
+
+## User and system interaction
 
 ||**Receiving and Processing commands**||
 |-|---------------------------------|-|
