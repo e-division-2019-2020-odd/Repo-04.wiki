@@ -14,7 +14,7 @@
 |4.Mobility|07|
 
 ## PUGH CHART
-|Objections|Design Idea 1|Design idea 2|Design idea 3|Design idea 4|Weightage|
+|Objections|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|Weightage|
 |----------|------------|--------------|-------------|-------------|---------|
 |Power efficient|Datum|-|+|--|09|
 |Durable and strong|Datum|+|++|-|09|
