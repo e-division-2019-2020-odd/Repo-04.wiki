@@ -35,7 +35,7 @@
 |  |quick enough|+|it is quick enough as it has light weight wheels|
 |  | mobility|--|its mobility is slow as it has catepillar wheels|
 |3.|power efficient|+|it is power efficient because it has electromagnetic force which needs less power|
-|  |durable and strong|++|it is very durable and strong as magnetic power has lpng life|
+|  |durable and strong|++|it is very durable and strong as magnetic power has long life|
 |  |quick enough|-|the machine is heavy compared to other designs|
 |  |mobility|+|its mobility is good as it runs on mini wheels|
 | 4. |power efficient|--|as it has complex body it needs more power|
