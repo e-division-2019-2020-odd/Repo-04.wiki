@@ -42,3 +42,18 @@
 |  |durable and strong|-|it is less durable because there are chances of faliure of front loading part(due to chain mechanism)|
 |  |quick enough|+|it is quick enough|
 |  |mobility|-|its mobilty is slow as it is complex compared to other designs|
+
+
+
+
+
+
+
+
+
+
+
+## component hierarchy:
+
+
+
