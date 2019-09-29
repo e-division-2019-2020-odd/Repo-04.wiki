@@ -54,7 +54,7 @@
 |6..|Commands are given to load the materials ||
 |  |**Loading the materials**||
 |7.|Start loading materials & items|  |	
-|8.|  |Check the weight of material & items|
+|8.|  |Check the weight and size of material or items|
 |9.|  |If appropriate machines starts loading|  |
 |10.|  |If not, rejects with red light indication|
 |11.|User changes load|  |	
