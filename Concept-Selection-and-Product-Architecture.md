@@ -36,9 +36,9 @@
 |  | mobility|--|its mobility is slow as it has catepillar wheels|
 |3.|power efficient|+|it is power efficient because it has electromagnetic force which needs less power|
 |  |durable and strong|++|it is very durable and strong as magnetic power has lpng life|
-|  |quick enough|-|the machine is hea5vy compared to other designs|
+|  |quick enough|-|the machine is heavy compared to other designs|
 |  |mobility|+|its mobility is good as it runs on mini wheels|
-| 4. |power efficient|--|as it has c5omplex body it needs more power|
-|  |durable and strong|-|it is less5 durable because there are chances of faliure of front loading part(due to chain mechanism)|
+| 4. |power efficient|--|as it has complex body it needs more power|
+|  |durable and strong|-|it is less durable because there are chances of faliure of front loading part(due to chain mechanism)|
 |  |quick enough|+|it is quick enough|
 |  |mobility|-|its mobilty is slow as it is complex compared to other designs|
