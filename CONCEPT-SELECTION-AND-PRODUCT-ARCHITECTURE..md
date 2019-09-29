@@ -23,7 +23,9 @@
 |+ Score|0|17|34|8||
 |- Score|0|-23|-8|-34||
 |Total|0|-6|26|-26||
-## justification of pugh chart
+The Best conceptual design is:______________
+
+## Justification of PUGH chart
 |design idea no.s|objective|score given|justification|
 |--|--|--|--|
 |1.|power efficient|datum|-|
@@ -42,7 +44,8 @@
 |  |durable and strong|-|it is less durable because there are chances of faliure of front loading part(due to chain mechanism)|
 |  |quick enough|+|it is quick enough|
 |  |mobility|-|its mobilty is slow as it is complex compared to other designs|
-
+ 
+Selected design:
 
 
 
