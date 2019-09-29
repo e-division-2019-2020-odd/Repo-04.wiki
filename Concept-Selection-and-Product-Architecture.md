@@ -56,4 +56,28 @@
 ## component hierarchy:
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/HKGUG%20(3).PNG)
 
+## system interaction details tables:
+1. user input system.
+|INPUT|LOADING AND UNLOADING|NOTIFICATIONS SYSTEM|
+|--|--|--|
+|material|   |    |
+|data|    |       |
+|energy|   |  |
+|spatial arrangement|   |   |
+ 
+2.loading and unloading system.
+|INPUT|USER INPUT SYSTEM|NOTIFICATION SYSTEM|
+|--|--|--|
+|material|  |  |
+|data|  |  |
+|energy|  |  |
+|spatial arrangement|  |  |
+3.Notification system.
+|INPUT|USER INPUT SYSTEM|LOADING AND UNLOADING|
+|--|--|--|
+|matreial|  |  |
+|data|  |  |
+|energy|  |  |
+|spatial arrangement|  |  |
+
 
