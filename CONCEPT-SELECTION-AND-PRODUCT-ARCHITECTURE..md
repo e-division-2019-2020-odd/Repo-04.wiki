@@ -43,9 +43,9 @@ The Best conceptual design is:______________
 | 4. |power efficient|--|as it has complex body it needs more power|
 |  |durable and strong|-|it is less durable because there are chances of faliure of front loading part(due to chain mechanism)|
 |  |quick enough|+|it is quick enough|
-|  |mobility|-|its mobilty is slow as it is complex compared to other designs|
+|  |mobility|-|its mobility is slow as it is complex compared to other designs|
  
-Selected design:
+## Selected design:
 
 
 
@@ -65,10 +65,10 @@ Selected design:
 
 4.Acknowledgement.
 
-## component hierarchy:
+## Component Hierarchy:
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/HKGUG%20(3).PNG)
 
-##  system interaction details tables:
+##  System Interaction details tables:
 
 ###  1. User input system.
 
