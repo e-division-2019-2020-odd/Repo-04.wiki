@@ -52,22 +52,31 @@
 
 
 
+## Identified list of subsystems:
+
+1.Input unit.
+
+2.Loading unit.
+
+3.Unloading unit.
+
+4.Acknowledgement.
 
 ## component hierarchy:
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/HKGUG%20(3).PNG)
 
 ##  system interaction details tables:
 
-###  1. user input system.
+###  1. User input system.
 
-|INPUT|LOADING AND UNLOADING|NOTIFICATIONS SYSTEM|
+|INPUT|LOADING AND UNLOADING SYSTEM|NOTIFICATIONS SYSTEM|
 |--|--|--|
 |material|   |    |
 |data|    |       |
 |energy|   |  |
 |spatial arrangement|   |   |
  
-###  2.loading and unloading system.
+###  2.Loading and Unloading system.
 
 |INPUT|USER INPUT SYSTEM|NOTIFICATION SYSTEM|
 |--|--|--|
@@ -78,9 +87,9 @@
 
 ###  3.Notification system.
 
-|INPUT|USER INPUT SYSTEM|LOADING AND UNLOADING|
+|INPUT|USER INPUT SYSTEM|LOADING AND UNLOADING SYSTEM|
 |--|--|--|
-|matreial|  |  |
+|material|  |  |
 |data|  |  |
 |energy|  |  |
 |spatial arrangement|  |  |
