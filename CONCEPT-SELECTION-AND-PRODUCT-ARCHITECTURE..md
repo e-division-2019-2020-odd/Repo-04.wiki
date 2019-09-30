@@ -74,27 +74,24 @@ The Best conceptual design is:______________
 
 |INPUT|LOADING AND UNLOADING SYSTEM|NOTIFICATIONS SYSTEM|
 |--|--|--|
-|material|   |    |
-|data|    |       |
-|energy|   |  |
-|spatial arrangement|   |   |
+|material|1   | 0   |
+|data|  0  |  0 |
+|energy|  1 |  1 |
  
 ###  2.Loading and Unloading system.
 
 |INPUT|USER INPUT SYSTEM|NOTIFICATION SYSTEM|
 |--|--|--|
-|material|  |  |
-|data|  |  |
-|energy|  |  |
-|spatial arrangement|  |  |
+|material| 0|  0|
+|data|  0|  1|
+|energy| 0 | 1|
 
 ###  3.Notification system.
 
 |INPUT|USER INPUT SYSTEM|LOADING AND UNLOADING SYSTEM|
 |--|--|--|
-|material|  |  |
-|data|  |  |
-|energy|  |  |
-|spatial arrangement|  |  |
+|material|  0|  1|
+|data| 1 |  0|
+|energy| 0 |  1|
 
 
