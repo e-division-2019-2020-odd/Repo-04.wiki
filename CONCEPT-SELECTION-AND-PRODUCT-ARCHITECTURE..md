@@ -46,6 +46,7 @@ The Best conceptual design is:______________
 |  |mobility|-|its mobility is slow as it is complex compared to other designs|
  
 ## Selected design:
+## Clustering of subsystems:
 
 
 
