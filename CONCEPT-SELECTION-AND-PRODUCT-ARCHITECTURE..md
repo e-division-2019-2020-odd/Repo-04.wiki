@@ -47,6 +47,7 @@ The Best conceptual design is:______________
  
 ## Selected design:
 ## Clustering of subsystems:
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/Capture%202.PNG?raw=true)
 
 
 
