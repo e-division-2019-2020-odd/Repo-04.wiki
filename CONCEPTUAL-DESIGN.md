@@ -80,8 +80,9 @@
 
 1.
  ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/IMG-20190918-WA0048.jpg)
-2.
 
+2.
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/IMG_20191008_215506.jpg)
 3.
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/forklift.jpg)
 4.
