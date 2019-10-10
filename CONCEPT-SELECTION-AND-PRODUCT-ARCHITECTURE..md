@@ -33,9 +33,9 @@ The Best conceptual design is:______________
 |   |quick enough|datum|-|
 |   |mobility|datum|-|
 |2.|power efficient|-|it has many robots at the base and elbows so it requires more power|
-|  |durable and strong|+|it has catepillar wheels and many connected arms so it is durable|
+|  |durable and strong|+|it has strong wheels and many connected arms so it is durable|
 |  |quick enough|+|it is quick enough as it has light weight wheels|
-|  | mobility|--|its mobility is slow as it has catepillar wheels|
+|  | mobility|--|its mobility is slow |
 |3.|power efficient|+|it is power efficient because it has electromagnetic force which needs less power|
 |  |durable and strong|++|it is very durable and strong as magnetic power has long life|
 |  |quick enough|-|the machine is heavy compared to other designs|
@@ -80,6 +80,14 @@ The Best conceptual design is:______________
 |material|1   | 0   |
 |data|  0  |  0 |
 |energy|  1 |  1 |
+
+### Justification:
+
+1.Material to load is given by user input system to loading and unloading system and no material is going to notification system.
+
+2.No data is transferred to both the systems.
+
+3.Energy is required for both the subsystems.
  
 ###  2.Loading and Unloading system.
 
@@ -89,6 +97,14 @@ The Best conceptual design is:______________
 |data|  0|  1|
 |energy| 0 | 1|
 
+### Justification:
+
+1.No material is going to both the subsystems.
+
+2.NO data is given to user input subsystem whereas data is transferred to notification system i.e;information is sent.
+
+3.No energy is sent to user input subsystem whereas notification subsystem needs energy for indication.
+
 ###  3.Notification system.
 
 |INPUT|USER INPUT SYSTEM|LOADING AND UNLOADING SYSTEM|
@@ -97,4 +113,10 @@ The Best conceptual design is:______________
 |data| 1 |  0|
 |energy| 0 |  1|
 
+### Justification:
 
+1.NO material is going to user input system whereas after loading material is transferred  is going to loading and unloading subsystem.
+
+2.Data is transferred from notification system to user input subsystem but not to loading and unloading system.
+
+3.NO energy is transferred from notification subsystem to user input subsystem whereas energy is required to notify after loading and unloading is done.
