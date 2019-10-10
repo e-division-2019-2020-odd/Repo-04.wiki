@@ -78,14 +78,14 @@
 |3.sensing|ultrasonic sensor![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/9%20-%20Copy.jpg)|IR senor![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/9%20-%20Copy.png)|passive infrared sensor![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/11%20-%20Copy.jpg)|pressure sensor![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/12.jpg)|
 |4.Medium of mobility|wheels![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/13.jpg)|tangent arms![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/14.jpg)|catepillar wheels![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/15.jpg)|rollers![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/16.jpg)|
 
-1.
+### DESIGN 1.
  ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/IMG-20190918-WA0048.jpg)
 
-2.
+### DESIGN 2.
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/IMG_20191008_215506.jpg)
-3.
+### DESIGN 3.
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/forklift.jpg)
-4.
+### DESIGN 4.
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/22222.jpg?raw=true)
 
 
