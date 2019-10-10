@@ -74,8 +74,8 @@
 |Function|Mean1|Mean2|Mean3|Mean4|
 |--|--|--|--|--|
 |1.Lifting |u-shapped gipper ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/1.jpg)|forklifts![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/3.png)|electromagnetic cranes![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/3.jpg)|robotic arm![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/2.jpg)|
-|2.mode of instructions|remote control![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/5.jpg)|control rods(like potentiometer)![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/6.jpg)|buttons![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/7%20-%20Copy.jpg)|via aurdino![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/8.jpg)|
-|3.sensing|ultrasonic sensor![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/9%20-%20Copy.jpg)|IR sensor![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/9%20-%20Copy.png)|passive infrared sensor![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/11%20-%20Copy.jpg)|pressure sensor![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/12.jpg)|
+|2.mode of communication|Bluetooth|Joysticks|APP|Signals|
+|3.sensing|ultrasonic sensor![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/9%20-%20Copy.jpg)|IR senor![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/9%20-%20Copy.png)|passive infrared sensor![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/11%20-%20Copy.jpg)|pressure sensor![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/12.jpg)|
 |4.Medium of mobility|wheels![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/13.jpg)|tangent arms![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/14.jpg)|catepillar wheels![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/15.jpg)|rollers![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/16.jpg)|
 
 1.
