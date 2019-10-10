@@ -77,6 +77,7 @@
 |2.mode of communication|Bluetooth module ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1hJq5H2B9etxizrMtuu-hbh1Pkmz04nL1c_qkaV5gYYAQPYvC) |Joysticks module ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-W--H9EEM8A81DoMd0DZyGX2SgB1Yi0_VaV2WFMh6ryzKPH2FGw) |remote ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWcYTw1kNhHxbaWE6DItY_Z8P3D36-DdgCVlhd8erS4vrjytYslA)|app control ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxEGXdP9b0bM5yX-XP5PwWHo9bz3XjgCsJIgTCaHKrDDpjaepv)|
 |3.sensing|ultrasonic sensor![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/9%20-%20Copy.jpg)|IR senor![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/9%20-%20Copy.png)|passive infrared sensor![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/11%20-%20Copy.jpg)|pressure sensor![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/12.jpg)|
 |4.Medium of mobility|wheels![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/13.jpg)|tangent arms![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/14.jpg)|catepillar wheels![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/15.jpg)|rollers![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/16.jpg)|
+|5.Acknowledgement|Buzzer|beep sound|LED|Vibration|
 
 ## DESIGN 1.
  ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/IMG-20190918-WA0048.jpg)
