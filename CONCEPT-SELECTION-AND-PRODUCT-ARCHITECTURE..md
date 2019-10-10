@@ -46,6 +46,7 @@ The Best conceptual design is:______________
 |  |mobility|-|its mobility is slow as it is complex compared to other designs|
  
 ## Selected design:
+![](https://github.com/e-division-2019-2020-odd/Repo-04/raw/master/IMG_20191008_215506.jpg)
 ## Clustering of subsystems:
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/Capture%202.PNG?raw=true)
 
