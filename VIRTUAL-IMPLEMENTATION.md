@@ -1,5 +1,6 @@
 ## SUBSYSTEM 1: Abhishek. Kulkarni
 ### 3D-Modelling:
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/wheels%20(2).PNG)
 
 ### Bill of materials:
 
