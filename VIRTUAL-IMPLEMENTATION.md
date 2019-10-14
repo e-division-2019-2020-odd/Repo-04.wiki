@@ -1,10 +1,40 @@
 ## SUBSYSTEM 1: Abhishek. Kulkarni
-3D-Modelling:
-Bill of materials:
-Flowchart:
-Circuit Diagram:
+### 3D-Modelling:
+
+### Bill of materials:
+
+### Flowchart:
+
+### Circuit Diagram:
+
 
 ## SUBSYSTEM 2:B.Ganesh
-3D-Modelling:
-Bill of materials:
-Flowchart:
+### 3D-Modelling:
+
+### Bill of materials:
+
+### Flowchart:
+
+### Circuit Diagram:
+
+##SUBSYSTEM 3:Vaishnavi
+### 3D-Modelling:
+
+### Bill of materials:
+
+### Flowchart:
+
+### Circuit Diagram:
+
+## SUBSYSTEM 4:Karthik.Naik
+### 3D-Modelling:
+
+### Bill of materials:
+
+### Flowchart:
+
+### Circuit Diagram:
+
+
+
+
