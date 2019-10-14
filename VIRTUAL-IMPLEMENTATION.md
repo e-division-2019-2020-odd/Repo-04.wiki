@@ -17,7 +17,7 @@
 
 ### Circuit Diagram:
 
-##SUBSYSTEM 3:Vaishnavi
+## SUBSYSTEM 3:Vaishnavi
 ### 3D-Modelling:
 
 ### Bill of materials:
