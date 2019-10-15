@@ -37,6 +37,7 @@
 |-|Total|3080|-|-|-|
 
 ### Flowchart:
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/e997d36bd8bdef97c8b1f943175580cbb455f983/FLOWCHART.PNG?raw=true)
 ### Circuit Diagram:
 
 ## SUBSYSTEM 4:Karthik.Naik
