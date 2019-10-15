@@ -27,9 +27,16 @@
 
 
 ### Bill of materials:
+|S.no|Components|Measurements|Quantity|Cost|
+|--|-----------|------------|---------|----|
+|1.|Acrylic|1*1 feet |4|500/-|
+|2.|DC Motor|-|2|50/-|
+|3.|Wires|-|-|50|
+|4.|Relay|-|2|90|
+|5.|Aurdino Mega 2560|-|-|750|
+|-|Total|3080|-|-|-|
 
 ### Flowchart:
-
 ### Circuit Diagram:
 
 ## SUBSYSTEM 4:Karthik.Naik
