@@ -64,6 +64,12 @@ Roll. No:506
 
 ### 3D-Modelling:
 
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/fork.PNG?raw=true)
+
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/f2.PNG?raw=true)
+
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/f4.PNG?raw=true)
+
 ### Bill of materials:
 | Sl. No. | Part | Description | quantity | cost per item in rs. |
 |------|------|------|--------|--------|
@@ -78,6 +84,8 @@ Roll. No:506
 | | Total | | | |
 
 ### Flowchart:
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/Untitled%20Diagram.jpg?raw=true)
+
 
 ### Circuit Diagram:
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/circuit.PNG?raw=true)
