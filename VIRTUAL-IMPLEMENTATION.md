@@ -11,14 +11,13 @@ Roll. No:513
 ### Bill of materials:
 |sl no.|part name|type of material used|description about part|quantity|fabrication process if needed|cost per item|
 |--|--|--|--|--|--|--|
-|1.|wheel|plastic|diameter is 3cm|4|cutting|--|
-|2.|tire|plastic|diameter is 4cm|4|cutting|--|
-|3.|dc motor|-|12V ,10rpm|4|-|--|
-|4.|2 channel relay|-|12V,1oA|4|-|--|
-|5.|aurdino board|-|mega 2560|1|-|--|
-|6.|jumper wires|-|male to female|20 pc|-|--|
-|7.|breadboard|-|830 point solderless board|1|-|65|
-|  |  |  |  |  |  |TOTAL=Rs.|
+|1.|wheel|plastic|diameter is 3cm|4|cutting|160|
+|2.|dc motor|-|12V ,10rpm|4|-|520|
+|3.|2 channel relay|-|12V,1oA|4|-|580|
+|4.|aurdino board|-|mega 2560|1|-|640|
+|5.|jumper wires|-|male to female|20 pc|-|70|
+|6.|breadboard|-|830 point solderless board|1|-|60|
+|  |  |  |  |  |  |TOTAL=Rs.1530|
 
 ### Flowchart:
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/FLOW%20CHART%20(2).PNG)
