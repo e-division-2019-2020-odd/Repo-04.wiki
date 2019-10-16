@@ -21,8 +21,7 @@ Roll. No:513
 |  |  |  |  |  |  |TOTAL=Rs.1530|
 
 ### Flowchart:
-![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/FLOW%20CHART%20(2).PNG)
-
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/123%20(2).PNG)
 ### Circuit Diagram:
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/circuit%20(2).PNG)
 
