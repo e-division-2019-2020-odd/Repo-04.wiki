@@ -1,4 +1,5 @@
-## SUBSYSTEM 1( WHEELS): Abhishek Kulkarni
+## SUBSYSTEM 1: Motional unit(wheels).
+Abhishek Kulkarni
 Roll. No:513
 
 ### 3D-Modelling:
@@ -23,6 +24,7 @@ Roll. No:513
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/FLOW%20CHART%20(2).PNG)
 
 ### Circuit Diagram:
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/circuit%20(2).PNG)
 
 
 ## SUBSYSTEM 2:B.Ganesh
