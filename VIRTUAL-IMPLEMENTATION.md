@@ -84,7 +84,7 @@ Roll. No:506
 | | Total | | | |
 
 ### Flowchart:
-![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/Untitled%20Diagram.jpg?raw=true)
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/flowchart.jpg?raw=true)
 
 
 ### Circuit Diagram:
