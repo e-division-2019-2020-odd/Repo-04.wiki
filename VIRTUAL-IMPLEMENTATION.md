@@ -65,10 +65,23 @@ Roll. No:506
 ### 3D-Modelling:
 
 ### Bill of materials:
+| Sl. No. | Part | Description | quantity | cost per item in rs. |
+|------|------|------|--------|--------|
+| 1. | Worm Screw | | 1 | |
+| 2. | Worm Gear | | 2 | |
+| 3. |  | | | |
+| 4. | DC Motor | | 1 | |
+| 5. | Relay module | | 1 | |
+| 6. | Wires | | | |
+| | Total | | | |
+| 7. | Arduino | Mega 2560 | 1 | 750 |
+| | Total | | | |
 
 ### Flowchart:
 
 ### Circuit Diagram:
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/circuit.PNG?raw=true)
+
 
 
 
