@@ -39,6 +39,7 @@ Roll. No:537
 |3|Aollow metal rod|2cmx1cm|1|
 |4|Servo moter|-|1|
 ### Flowchart:
+![image](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/FLOW%20CHART%20GANESH.png)
 
 ### Circuit Diagram:
 
