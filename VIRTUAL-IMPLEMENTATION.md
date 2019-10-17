@@ -22,7 +22,7 @@ Roll. No:513
 ### Flowchart:
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/123%20(2).PNG)
 ### Circuit Diagram:
-![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/circuit%20(2).PNG)
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/ss%20(2).PNG)
 
 
 ## SUBSYSTEM 2:B.Ganesh
