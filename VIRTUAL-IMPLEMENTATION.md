@@ -32,7 +32,12 @@ Roll. No:537
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/gggg.png)
 
 ### Bill of materials:
-
+|sl.no|Components|Measurments|Quantity|
+|---|---|---|---|
+|1|Acrylic|1feetx1feet (hxg)|2|
+|2|IR Sensor|-|2|
+|3|Aollow metal rod|2cmx1cm|1|
+|4|Servo moter|-|1|
 ### Flowchart:
 
 ### Circuit Diagram:
