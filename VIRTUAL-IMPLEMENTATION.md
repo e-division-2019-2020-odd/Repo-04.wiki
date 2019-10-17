@@ -45,8 +45,8 @@ Roll. No:550
 
 
 ### Bill of materials:
-|S.no|Components|Measurements|Quantity|Cost|
-|--|-----------|------------|---------|----|
+|S.no|Components|Measurements|Quantity|
+|--|-----------|------------|---------|
 |1.|Acrylic|1*1 feet |4|
 |2.|DC Motor|-|2|
 |3.|Wires|-|-|
@@ -71,17 +71,16 @@ Roll. No:506
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/f4.PNG?raw=true)
 
 ### Bill of materials:
-| Sl. No. | Part | Description | quantity | cost per item in rs. |
-|------|------|------|--------|--------|
-| 1. | Worm Screw | | 1 | |
-| 2. | Worm Gear | | 2 | |
+| Sl. No. | Part | Description | quantity | 
+|------|------|------|--------|
+| 1. | Worm Screw | | 1 | 
+| 2. | Worm Gear | | 2 | 
 | 3. |  | | | |
-| 4. | DC Motor | | 1 | |
-| 5. | Relay module | | 1 | |
-| 6. | Wires | | | |
-| | Total | | | |
-| 7. | Arduino | Mega 2560 | 1 | 750 |
-| | Total | | | |
+| 4. | DC Motor | | 1 | 
+| 5. | Relay module | | 1 | 
+| 6. | Wires | | | 
+| | Total | | | 
+| 7. | Arduino | Mega 2560 | 1 |
 
 ### Flowchart:
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/flowchart.jpg?raw=true)
