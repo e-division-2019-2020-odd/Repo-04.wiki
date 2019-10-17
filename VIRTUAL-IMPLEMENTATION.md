@@ -71,16 +71,16 @@ Roll. No:506
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/f4.PNG?raw=true)
 
 ### Bill of materials:
-| Sl. No. | Part | Description | quantity | 
-|------|------|------|--------|
-| 1. | Worm Screw | | 1 | 
-| 2. | Worm Gear | | 2 | 
-| 3. |  | | | |
-| 4. | DC Motor | | 1 | 
-| 5. | Relay module | | 1 | 
-| 6. | Wires | | | 
-| | Total | | | 
-| 7. | Arduino | Mega 2560 | 1 |
+| Sl. No. | Part | Description |Material with which the part is made up of| quantity | Fabrication process if required |
+|------|------|------|--------|-------|--------|
+| 1. | Worm Screw | 50mm diameter |Plastic| 1 | -|
+| 2. | Worm Gear | 60mm to 100 mm length | Plastic | 2 | -|
+| 3. | Nut |100mm to 200mm length | Plastic| 1 | Cutting|-|
+| 4. | Plastic Rod | 50mm to 100mm length| Plastic | 1 | Cutting and shaping|-|
+| 5. | DC Motor |-|- | 1 | -|
+| 6. | Relay module |- |- | 1 |- |
+| 7. | Wires | -|- | -|
+| 8. | Arduino | Mega 2560 | -| 1 |-|
 
 ### Flowchart:
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/flowchart.jpg?raw=true)
