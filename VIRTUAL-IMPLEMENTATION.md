@@ -21,7 +21,7 @@ Roll. No:513
 |6.|breadboard![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA3dMWi64yaUw0Luz5dO3YyNO-xQHaQ7VkrZp6ul3AyvTqY1XL)|-|830 point solderless board|1|
 
 ### Flowchart:
-![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/123%20(3).PNG)
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/123%20(4).PNG)
 ### Circuit Diagram:
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/ss%20(3).PNG)
 
