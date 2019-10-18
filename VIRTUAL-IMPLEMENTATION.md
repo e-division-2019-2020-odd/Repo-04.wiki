@@ -17,12 +17,13 @@ Roll. No:513
 |3.|battery|-|12V|1|-|
 |4.|aurdino board|-|mega 2560|1|-|
 |5.|jumper wires|-|male to female|20 pc|-|
+|6.|bluthooth module|-|-|HC-05|1|-|
 |6.|breadboard|-|830 point solderless board|1|
 
 ### Flowchart:
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/123%20(2).PNG)
 ### Circuit Diagram:
-![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/ss%20(2).PNG)
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/ss%20(3).PNG)
 
 
 ## SUBSYSTEM 2:B.Ganesh
