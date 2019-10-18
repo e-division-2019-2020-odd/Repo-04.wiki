@@ -12,7 +12,7 @@ Roll. No:513
 ### Bill of materials:
 |sl no.|part name|type of material used|description about part|quantity|fabrication process if needed|
 |--|--|--|--|--|--|
-|1.|wheel|plastic|diameter is 3cm|4|cutting|
+|1.|wheel![](https://github.com/e-division-2019-2020-odd/Repo-04/raw/master/13.jpg)|plastic|diameter is 3cm|4|cutting|
 |2.|dc motor|-|12V ,10rpm|4|soldering|
 |3.|battery|-|12V|1|-|
 |4.|aurdino board|-|mega 2560|1|-|
