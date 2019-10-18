@@ -42,8 +42,6 @@ Roll. No:537
 ### Flowchart:
 ![image](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/FLOW%20CHART%20GANESH.png)
 
-### Circuit Diagram:
-
 ## SUBSYSTEM 3:Vaishnavi
 Roll. No:550
 
