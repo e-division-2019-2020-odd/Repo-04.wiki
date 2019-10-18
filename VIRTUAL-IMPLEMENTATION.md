@@ -16,9 +16,9 @@ Roll. No:513
 |2.|dc motor|-|12V ,10rpm|4|soldering|
 |3.|battery|-|12V|1|-|
 |4.|aurdino board|-|mega 2560|1|-|
-|5.|jumper wires|-|male to female|20 pc|-|
+|5.|jumper wires![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkr-u5AMlcSWot8wQ9g--BHxEAEf3sgaeYIZmARfcu8kyLRbib)|-|male to female|20 pc|-|
 |6.|bluthooth module![](https://camo.githubusercontent.com/a7d32a19c59ef07ae8a09112e682b839c440e7f9/68747470733a2f2f656e637279707465642d74626e302e677374617469632e636f6d2f696d616765733f713d74626e3a414e643947635331684a713548324239657478697a724d7475752d68626831506b6d7a30346e4c31635f716b615635675959415150597643)|-|HC-05|1|-|-|
-|6.|breadboard|-|830 point solderless board|1|
+|6.|breadboard![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA3dMWi64yaUw0Luz5dO3YyNO-xQHaQ7VkrZp6ul3AyvTqY1XL)|-|830 point solderless board|1|
 
 ### Flowchart:
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/123%20(2).PNG)
