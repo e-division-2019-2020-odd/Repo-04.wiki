@@ -98,6 +98,7 @@ Roll. No:506
 ### Bill of materials:
 ### Flowchart:
 ### Circuit Diagram:
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/int%20circuit.png?raw=true)
 
 
 
