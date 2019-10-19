@@ -96,6 +96,23 @@ Roll. No:506
 ## INTEGRATION OF SUBSYSTEMS
 ### 3D- Modelling:
 ### Bill of materials:
+|serial no|Components|Measurments|Quantity|
+|--|----|-----|---|
+ |1 |acrylic|-|-|
+|2|Dc Motor|6|-|
+|3|battiry|-|-|
+|4|Ourdino board|mega 2500|1|
+|5|Jumper wire|Male Female|-|
+|6|bread board|830 point solid less board|1|
+|7|Wheels|-|4|
+|8|IR sensor|-|-|
+|9|Hollow rod|-|-|
+|10|Servo motor|-|-|
+|11|Relay|V L N 2003 |1|
+|12|Worm screw|-|1|
+|13|Worm gear|-|one pair|
+|14|Nuts& Bolts|-|-|
+|15|wires Rous|Aluminium Wire|-|
 ### Flowchart:
 ### Circuit Diagram:
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/int%20circuit.png?raw=true)
