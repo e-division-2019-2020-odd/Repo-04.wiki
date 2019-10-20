@@ -22,8 +22,10 @@ Roll. No:513
 
 ### Flowchart:
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/123%20(4).PNG)
+
 ### Circuit Diagram:
-![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/ss%20(3).PNG)
+
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/ak%20circuit.png?raw=true)
 
 
 ## SUBSYSTEM 2:B.Ganesh
@@ -98,10 +100,10 @@ Roll. No:506
 ### Bill of materials:
 |serial no|Components|Measurments|Quantity|
 |--|----|-----|---|
- |1 |acrylic|-|-|
+ |1 |Acrylic|-|-|
 |2|Dc Motor|6|-|
-|3|battiry|-|-|
-|4|Ourdino board|mega 2500|1|
+|3|battery|-|-|
+|4|Arduino board|mega 2500|1|
 |5|Jumper wire|Male Female|-|
 |6|bread board|830 point solid less board|1|
 |7|Wheels|-|4|
@@ -112,7 +114,7 @@ Roll. No:506
 |12|Worm screw|-|1|
 |13|Worm gear|-|one pair|
 |14|Nuts& Bolts|-|-|
-|15|wires Rous|Aluminium Wire|-|
+|15|wires Rolls|Aluminium Wire|-|
 ### Flowchart:
 ### Circuit Diagram:
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/int%20circuit.png?raw=true)
