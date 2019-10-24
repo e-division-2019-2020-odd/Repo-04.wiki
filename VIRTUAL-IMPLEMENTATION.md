@@ -1,4 +1,6 @@
-## SUBSYSTEM 1: Motional unit(wheels).     [ Abhishek Kulkarni   ,   Roll. No:513]
+## SUBSYSTEM 1: Motional unit(wheels).     
+###  Abhishek Kulkarni
+###  Roll. No:513
 
 
 ###  3D-Modelling:
@@ -27,8 +29,9 @@
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/ak%20circuit.png?raw=true)
 
 
-## SUBSYSTEM 2:B.Ganesh
-Roll. No:537
+## SUBSYSTEM 2
+### B.Ganesh
+### Roll. No:537
 
 ### 3D-Modelling:
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/gggg.png)
@@ -43,8 +46,9 @@ Roll. No:537
 ### Flowchart:
 ![image](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/FLOW%20CHART%20GANESH.png)
 
-## SUBSYSTEM 3:Vaishnavi
-Roll. No:550
+## SUBSYSTEM 3
+### Vaishnavi
+### Roll. No:550
 
 ### 3D-Modelling:
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/counter%20(2).PNG)
@@ -66,8 +70,9 @@ Roll. No:550
 ### Circuit Diagram:
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/circuit%201.png?raw=true)
 
-## SUBSYSTEM 4:Karthik.Naik
-Roll. No:506
+## SUBSYSTEM 4
+### Karthik.Naik
+### Roll. No:506
 
 ### 3D-Modelling:
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/fork.PNG?raw=true)
