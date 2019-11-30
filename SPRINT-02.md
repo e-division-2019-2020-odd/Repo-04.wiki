@@ -1,13 +1,13 @@
 ## BUILDING PHASE:
 
-**a.SUBSYSTEM NAME: Base(Movement)**
+### **a.SUBSYSTEM NAME: FORKS[Function-Loading and Unloading]**
 
-**b.FABRICATION PLAN:**
+### **b.FABRICATION PLAN:**
 
-**c.INTERACTION ASPECT DETAILS:**
+### **c.INTERACTION ASPECT DETAILS:**
 
-**d.BUILT SUBSYSTEM IMAGE:**
+### **d.BUILT SUBSYSTEM IMAGE:**
 
-**e.PROGRAM:**
+### **e.PROGRAM:**
 
 ## TESTING PHASE
