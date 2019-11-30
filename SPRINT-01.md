@@ -1,11 +1,13 @@
 ## BUILDING PHASE:
 
-**a.SUBSYSTEM NAME: Base(Movement)**
+### **a.SUBSYSTEM NAME: Base(Movement)**
 
-**b.FABRICATION PLAN:**
+### **b.FABRICATION PLAN:**
+
 The fabrication plan of sprint-1 i.e; a base that performs a function of movement.It involves that usage of 4 dc motors that are controlled by two 2-channel relay with 12V input that is integrated with arduino mega 2560.
 
-**c.INTERACTION ASPECT DETAILS:**
+### **c.INTERACTION ASPECT DETAILS:**
+
 
 |INPUT|LOADING AND UNLOADING SYSTEM|
 |--|--|
@@ -22,8 +24,8 @@ The fabrication plan of sprint-1 i.e; a base that performs a function of movemen
 3.Energy is required for the subsystem.
  
 
-**d.BUILT SUBSYSTEM IMAGE:**
+### **d.BUILT SUBSYSTEM IMAGE:**
 
-**e.PROGRAM:**
+### **e.PROGRAM:**
 
 ## TESTING PHASE
