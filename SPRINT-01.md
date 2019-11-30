@@ -6,12 +6,7 @@
 The fabrication plan of sprint-1 i.e; a base that performs a function of movement.It involves that usage of 4 dc motors that are controlled by two 2-channel relay with 12V input that is integrated with arduino mega 2560.
 
 **c.INTERACTION ASPECT DETAILS:**
-|--|Sub system 2|
-|--|--|
-|Energy Interaction|0|
-|Data Interaction|||
-|Material Interaction|||
-|Spatial Interaction|||
+
 
 **d.BUILT SUBSYSTEM IMAGE:**
 
