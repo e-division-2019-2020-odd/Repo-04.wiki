@@ -1,6 +1,6 @@
 ## BUILDING PHASE:
 
-### **a.SUBSYSTEM NAME: Base[Function-Movement]**
+### **a.SUBSYSTEM NAME: BASE[Function-Movement]**
 
 ### **b.FABRICATION PLAN:**
 
