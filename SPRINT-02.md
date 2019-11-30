@@ -4,8 +4,9 @@
 
 ### **b.FABRICATION PLAN:**
 
+The fabrication plan of sprint 2 i.e;forks that performs the function of loading and unloading objects.It involves the usage of a dc motor to which a pinion is attached and along the fork mechanism rack is attached and controlled by a 2-channel relay thus,using rack and pinion mechanism the forks go up and down and perform loading and unloading with a 12V input that integrated with arduino mega 2560. 
+
 ### **c.INTERACTION ASPECT DETAILS:**
-###  2.Loading and Unloading system.
 
 |INPUT|SUBSYSTEM-1|
 |--|--|
