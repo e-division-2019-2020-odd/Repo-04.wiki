@@ -9,7 +9,7 @@ The fabrication plan of sprint-1 i.e; a base that performs a function of movemen
 ### **c.INTERACTION ASPECT DETAILS:**
 
 
-|INPUT|LOADING AND UNLOADING SYSTEM|
+|INPUT|SUBSYSTEM-2|
 |--|--|
 |material|1   | 
 |data|  0  | 
