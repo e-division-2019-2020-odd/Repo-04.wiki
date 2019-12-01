@@ -25,6 +25,7 @@ The fabrication plan of sprint-1 i.e; a base that performs a function of movemen
  
 
 ### **d.BUILT SUBSYSTEM IMAGE:**
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/IMG-20191114-WA0029.jpg)
 
 ### **e.PROGRAM:**
 
