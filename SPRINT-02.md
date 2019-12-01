@@ -25,6 +25,7 @@ The fabrication plan of sprint 2 i.e;forks that performs the function of loading
 
 
 ### **d.BUILT SUBSYSTEM IMAGE:**
+![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/IMG-20191116-WA0002.jpg)
 
 ### **e.PROGRAM:**
 
