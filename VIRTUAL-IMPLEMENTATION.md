@@ -102,11 +102,7 @@
 ## INTEGRATION OF SUBSYSTEMS
 ### 3D- Modelling:
 
-![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/final2.PNG?raw=true)
 
-![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/final%203.PNG?raw=true)
-
-![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/final.PNG?raw=true)
 ### Bill of materials:
 |serial no|Components|Measurments|Quantity|
 |--|----|-----|---|
