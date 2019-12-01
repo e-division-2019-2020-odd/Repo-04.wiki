@@ -126,9 +126,50 @@
 ### Circuit Diagram:
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/int%20circuit.png?raw=true)
 
+## Motor Sizing 
 
+Total weight=120 g
 
+load =1/120 g
 
+diameter=5
 
+radius=2.5
+
+Force=1/12*10
+
+F=0.08 N
+
+Torque=f*r
+
+       =0.08*2.5
+
+       =2 N
+
+Factory of safety=1.5
+
+                  =1.5*2
+
+                  =3
+
+ therefore, 30 rpm dc motor should be used.
+
+## Battery Sizing:
+
+Minimum current a battery emits = 0.3 A
+
+we are using 5 motors
+
+         =0.3*5
+
+         =1.5 A
+
+we need them to work for 3 hours
+
+ =1.5*3 hrs
+
+ =4.5 Amp/hr
+
+Therefore 12V battery should be used.
 
 
