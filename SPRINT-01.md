@@ -29,4 +29,52 @@ The fabrication plan of sprint-1 i.e; a base that performs a function of movemen
 
 ### **e.PROGRAM:**
 
-## TESTING PHASE
+{pinMode(5,OUTPUT);
+
+  pinMode(6,OUTPUT);
+
+  pinMode(11,OUTPUT);
+
+  pinMode(12,OUTPUT);
+
+  Serial.begin(11500);
+
+}
+
+void loop() {
+   
+  {
+    digitalWrite(11,HIGH);
+
+    digitalWrite(12,HIGH);
+
+    digitalWrite(6,HIGH);
+
+    digitalWrite(5,HIGH);
+
+    delay(500);
+
+    digitalWrite(11,LOW);
+
+    digitalWrite(12,LOW);
+
+    digitalWrite(6,HIGH);
+
+    digitalWrite(5,HIGH);
+
+    delay(500);
+
+    digitalWrite(11,HIGH);
+
+    digitalWrite(12,HIGH);
+
+    digitalWrite(6,LOW);
+
+    digitalWrite(5,LOW);
+
+    delay(500);
+   
+  }
+
+ }
+
