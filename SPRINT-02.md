@@ -28,5 +28,36 @@ The fabrication plan of sprint 2 i.e;forks that performs the function of loading
 ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/IMG-20191116-WA0002.jpg) ![](https://github.com/e-division-2019-2020-odd/Repo-04/blob/master/IMG-20191120-WA0034.jpg)
 
 ### **e.PROGRAM:**
+void setup() {
+  
+   pinMode(2,OUTPUT);
 
-## TESTING PHASE
+  pinMode(3,OUTPUT);
+
+  Serial.begin(9600);
+
+
+
+}
+
+void loop() {
+
+{
+    digitalWrite(2,HIGH);
+
+    digitalWrite(3,LOW);
+
+    delay(800);
+}
+
+{
+    digitalWrite(2,LOW);
+
+    digitalWrite(3,HIGH);
+
+    delay(800);
+  }
+
+}         
+
+
