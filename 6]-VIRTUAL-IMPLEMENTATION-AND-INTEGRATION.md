@@ -146,7 +146,7 @@ Torque=f*r
 
        =2 N
 
-Factory of safety=1.5
+Factor of safety=1.5
 
                   =1.5*2
 
